@@ -1,3 +1,32 @@
+export type PartnerSocialPlatform =
+  | 'instagram'
+  | 'facebook'
+  | 'linkedin'
+  | 'x'
+  | 'whatsapp';
+
+export interface PartnerSocialLink {
+  platform: PartnerSocialPlatform;
+  label: string;
+  href: string;
+}
+
+export interface PartnerConfig {
+  name: string;
+  shortName: string;
+  logo: {
+    src: string;
+    width: number;
+    height: number;
+    alt: string;
+  };
+  website: string;
+  email: string;
+  phone: string;
+  address: string;
+  socials: PartnerSocialLink[];
+}
+
 export interface SiteConfig {
   brandName: string;
   brandDisplayName: string;
@@ -11,6 +40,10 @@ export interface SiteConfig {
     tiktok: string;
     instagram: string;
   };
+  /**
+   * Official collaboration partner details rendered by PartnerSection.
+   */
+  partner: PartnerConfig;
   /**
    * Optional endpoint URL (e.g. Formspree, Netlify Forms, or a custom API)
    * that accepts POST FormData submissions from the "Share Your Story" form.
@@ -32,6 +65,48 @@ export const siteConfig: SiteConfig = {
     whatsapp: '+234 708 031 6547',
     tiktok: 'https://www.tiktok.com/@enekoles',
     instagram: 'https://www.instagram.com/enekoless',
+  },
+  partner: {
+    name: 'Mablevi Lupus Foundation',
+    shortName: 'MLF',
+    logo: {
+      src: './images/mablevi-lupus-foundation.png',
+      width: 496,
+      height: 503,
+      alt: 'Mablevi Lupus Foundation logo',
+    },
+    website: 'https://mablevilupusfoundation.com/',
+    email: 'mablevilupusfoundation@yahoo.com',
+    phone: '+234 818 501 8688',
+    address:
+      'No 42 Sherifat Adenusi Avenue, ACO Estate, Lifecamp, Abuja, Nigeria',
+    socials: [
+      {
+        platform: 'instagram',
+        label: 'Instagram',
+        href: 'https://www.instagram.com/mablevilupusfoundation/',
+      },
+      {
+        platform: 'facebook',
+        label: 'Facebook',
+        href: 'https://www.facebook.com/share/15rsAfek4s/?mibextid=wwXIfr',
+      },
+      {
+        platform: 'linkedin',
+        label: 'LinkedIn',
+        href: 'https://www.linkedin.com/in/mablevi-lupus-foundation-4b7408365',
+      },
+      {
+        platform: 'x',
+        label: 'X',
+        href: 'https://x.com/mablevilupusng',
+      },
+      {
+        platform: 'whatsapp',
+        label: 'WhatsApp Community',
+        href: 'https://chat.whatsapp.com/F5GdWRqHGeYIWocCHrvmUW?mode=ac_c',
+      },
+    ],
   },
   storyFormEndpoint: '',
 };
@@ -72,6 +147,28 @@ export function getWhatsAppHref(prefillMessage?: string): string | null {
     return `https://wa.me/${digits}?text=${encodeURIComponent(prefillMessage)}`;
   }
   return `https://wa.me/${digits}`;
+}
+
+/**
+ * Builds a mailto: href for any email address, or null if empty/placeholder.
+ */
+export function getMailtoHref(email: string): string | null {
+  const trimmed = email.trim();
+  if (isPlaceholder(trimmed)) return null;
+  return `mailto:${trimmed}`;
+}
+
+/**
+ * Builds a tel: href for a published phone number, or null if empty/placeholder.
+ */
+export function getTelHref(phone: string): string | null {
+  const trimmed = phone.trim();
+  if (isPlaceholder(trimmed)) return null;
+
+  const digits = trimmed.replace(/\D/g, '');
+  if (!digits) return null;
+
+  return `tel:${trimmed.startsWith('+') ? '+' : ''}${digits}`;
 }
 
 /**

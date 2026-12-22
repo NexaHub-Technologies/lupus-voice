@@ -7,6 +7,7 @@ import { FounderSection } from '@/sections/FounderSection';
 import { HeroSection } from '@/sections/HeroSection';
 import { LearnSection, type LearnTabId } from '@/sections/LearnSection';
 import { MissionSection } from '@/sections/MissionSection';
+import { PartnerSection } from '@/sections/PartnerSection';
 import { ShareStorySection } from '@/sections/ShareStorySection';
 import { SiteFooter } from '@/sections/SiteFooter';
 import { SiteHeader } from '@/sections/SiteHeader';
@@ -127,6 +128,10 @@ export function App() {
         requestAnimationFrame(() => {
           document.getElementById('learn')?.scrollIntoView({ behavior: 'auto', block: 'start' });
         });
+      } else if (hash === 'partner') {
+        requestAnimationFrame(() => {
+          document.getElementById('partner')?.scrollIntoView({ behavior: 'auto', block: 'start' });
+        });
       } else if (hash === 'collaborate' || hash === 'contact') {
         requestAnimationFrame(() => {
           document.getElementById('collaborate')?.scrollIntoView({ behavior: 'auto', block: 'start' });
@@ -169,6 +174,7 @@ export function App() {
           onTabChange={setLearnTab}
           onNavigateToStory={() => navigate('share-story')}
         />
+        <PartnerSection />
         <CollaborateSection />
         <ShareStorySection />
       </main>
