@@ -1,0 +1,546 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ascending Lavender Butterfly and Botanical Sprigs</title>
+  <desc id="hero-desc">An editorial fine-art illustration of a delicate translucent lavender butterfly ascending gently above curving botanical lavender sprigs inside a minimal arched hairline frame.</desc>
+  <defs>
+    <!-- Canvas & Atmospheric Gradients -->
+    <linearGradient id="hero-bg-grad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#FAF7FE"/>
+      <stop offset="100%" stop-color="#F3ECFC"/>
+    </linearGradient>
+
+    <radialGradient id="hero-aura-outer" cx="0.52" cy="0.38" r="0.50">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0.56"/>
+      <stop offset="54%" stop-color="#F3ECFC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FAF7FE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-aura-inner" cx="0.52" cy="0.37" r="0.31">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#E3D6F5" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C7B1E6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-aura-halo" cx="0.50" cy="0.40" r="0.42">
+      <stop offset="0%" stop-color="#C7B1E6" stop-opacity="0.20"/>
+      <stop offset="68%" stop-color="#E3D6F5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-ground-glow" cx="0.50" cy="0.88" r="0.46">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0.52"/>
+      <stop offset="58%" stop-color="#F3ECFC" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FAF7FE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wing-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#C7B1E6" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#E3D6F5" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Arch Frame Gradient -->
+    <linearGradient id="hero-arch-stroke" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#C7B1E6" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#E3D6F5" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Botanical Gradients -->
+    <linearGradient id="hero-stem-dark" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.78"/>
+      <stop offset="60%" stop-color="#5B2C8E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7442AB" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <linearGradient id="hero-stem-soft" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0%" stop-color="#7442AB" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="hero-leaf-grad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5B2C8E" stop-opacity="0.56"/>
+      <stop offset="58%" stop-color="#7442AB" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="hero-leaf-pale" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7442AB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C7B1E6" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="hero-bud-rich" x1="0.2" y1="1" x2="0.8" y2="0">
+      <stop offset="0%" stop-color="#5B2C8E"/>
+      <stop offset="52%" stop-color="#7442AB"/>
+      <stop offset="100%" stop-color="#A480CF"/>
+    </linearGradient>
+
+    <linearGradient id="hero-bud-mid" x1="0.2" y1="1" x2="0.8" y2="0">
+      <stop offset="0%" stop-color="#7442AB"/>
+      <stop offset="55%" stop-color="#A480CF"/>
+      <stop offset="100%" stop-color="#C7B1E6"/>
+    </linearGradient>
+
+    <linearGradient id="hero-bud-pale" x1="0.2" y1="1" x2="0.8" y2="0">
+      <stop offset="0%" stop-color="#A480CF"/>
+      <stop offset="60%" stop-color="#C7B1E6"/>
+      <stop offset="100%" stop-color="#E3D6F5"/>
+    </linearGradient>
+
+    <!-- Butterfly Wing Base Gradients -->
+    <linearGradient id="hero-fw-left-base" x1="0.95" y1="0.85" x2="0.06" y2="0.08">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="22%" stop-color="#E3D6F5" stop-opacity="0.88"/>
+      <stop offset="54%" stop-color="#C7B1E6" stop-opacity="0.84"/>
+      <stop offset="78%" stop-color="#A480CF" stop-opacity="0.88"/>
+      <stop offset="93%" stop-color="#7442AB" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="hero-fw-right-base" x1="0.05" y1="0.85" x2="0.94" y2="0.08">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="24%" stop-color="#E3D6F5" stop-opacity="0.84"/>
+      <stop offset="56%" stop-color="#C7B1E6" stop-opacity="0.80"/>
+      <stop offset="80%" stop-color="#7442AB" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <linearGradient id="hero-hw-left-base" x1="0.92" y1="0.06" x2="0.16" y2="0.95">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="26%" stop-color="#E3D6F5" stop-opacity="0.84"/>
+      <stop offset="58%" stop-color="#C7B1E6" stop-opacity="0.80"/>
+      <stop offset="82%" stop-color="#7442AB" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#5B2C8E" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="hero-hw-right-base" x1="0.08" y1="0.06" x2="0.84" y2="0.95">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="28%" stop-color="#E3D6F5" stop-opacity="0.80"/>
+      <stop offset="60%" stop-color="#A480CF" stop-opacity="0.78"/>
+      <stop offset="84%" stop-color="#7442AB" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0.86"/>
+    </linearGradient>
+
+    <!-- Soft Wet-on-Wet Watercolor Wash Radial Gradients (no hard ellipse edges) -->
+    <radialGradient id="hero-wing-glow-l" cx="0.78" cy="0.74" r="0.62">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="48%" stop-color="#FAF7FE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wing-glow-r" cx="0.22" cy="0.74" r="0.62">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.76"/>
+      <stop offset="48%" stop-color="#FAF7FE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wash-lilac" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#C7B1E6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C7B1E6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wash-wisteria" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#A480CF" stop-opacity="0.46"/>
+      <stop offset="56%" stop-color="#7442AB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7442AB" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wash-plum" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#5B2C8E" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#44206B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wing-edge-l" cx="0.06" cy="0.22" r="0.72">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.58"/>
+      <stop offset="34%" stop-color="#5B2C8E" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#A480CF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-wing-edge-r" cx="0.94" cy="0.22" r="0.72">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.54"/>
+      <stop offset="34%" stop-color="#5B2C8E" stop-opacity="0.26"/>
+      <stop offset="70%" stop-color="#7442AB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7442AB" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-hw-rim-l" cx="0.22" cy="0.86" r="0.74">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.54"/>
+      <stop offset="36%" stop-color="#5B2C8E" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#A480CF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-hw-rim-r" cx="0.78" cy="0.86" r="0.74">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.52"/>
+      <stop offset="36%" stop-color="#5B2C8E" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#7442AB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7442AB" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hero-fw-overlap-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#44206B" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hero-body-grad" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%" stop-color="#5B2C8E"/>
+      <stop offset="42%" stop-color="#44206B"/>
+      <stop offset="100%" stop-color="#2D1647"/>
+    </linearGradient>
+
+    <!-- Wing Clip Paths -->
+    <clipPath id="hero-clip-fw-left">
+      <path d="M -3 -16 C -34 -66, -110 -116, -162 -106 C -188 -101, -196 -74, -188 -46 C -183 -28, -172 -12, -164 0 C -154 14, -138 25, -120 31 C -104 36, -86 38, -68 32 C -44 24, -20 15, -3 5 Z"/>
+    </clipPath>
+    <clipPath id="hero-clip-fw-right">
+      <path d="M 3 -16 C 30 -66, 94 -116, 138 -106 C 160 -101, 168 -74, 160 -46 C 156 -28, 147 -12, 140 0 C 132 14, 118 25, 102 31 C 88 36, 72 38, 56 32 C 36 24, 17 15, 3 5 Z"/>
+    </clipPath>
+    <clipPath id="hero-clip-hw-left">
+      <path d="M -3 6 C -34 14, -90 22, -118 42 C -138 56, -138 82, -122 102 C -110 118, -94 134, -76 144 C -60 152, -40 150, -30 134 C -18 114, -16 88, -11 60 C -8 40, -5 20, -3 6 Z"/>
+    </clipPath>
+    <clipPath id="hero-clip-hw-right">
+      <path d="M 3 6 C 29 14, 76 22, 100 42 C 118 56, 118 82, 104 102 C 94 118, 80 134, 65 144 C 51 152, 34 150, 26 134 C 15 114, 13 88, 9 60 C 7 40, 5 20, 3 6 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Layer 1: Luminous Whisper-Lavender Background & Soft Auras -->
+  <rect width="560" height="620" fill="url(#hero-bg-grad)"/>
+  <ellipse cx="290" cy="238" rx="262" ry="268" fill="url(#hero-aura-outer)"/>
+  <ellipse cx="296" cy="242" rx="212" ry="214" fill="url(#hero-aura-halo)"/>
+  <ellipse cx="288" cy="234" rx="156" ry="158" fill="url(#hero-aura-inner)"/>
+  <ellipse cx="280" cy="548" rx="250" ry="118" fill="url(#hero-ground-glow)"/>
+
+  <!-- Layer 2: Fine Editorial Arched Hairline & Celestial Crescent -->
+  <g fill="none">
+    <path d="M 54 576 L 54 270 A 226 226 0 0 1 506 270 L 506 576" stroke="url(#hero-arch-stroke)" stroke-width="1"/>
+    <path d="M 68 564 L 68 272 A 212 212 0 0 1 492 272 L 492 564" stroke="#E3D6F5" stroke-width="0.65" opacity="0.58"/>
+    <path d="M 134 282 A 164 164 0 0 1 390 112" stroke="#C7B1E6" stroke-width="0.85" stroke-linecap="round" opacity="0.46"/>
+    <path d="M 434 228 A 154 154 0 0 1 258 398" stroke="#E3D6F5" stroke-width="0.8" stroke-linecap="round" opacity="0.60"/>
+    <circle cx="292" cy="246" r="184" stroke="#E3D6F5" stroke-width="0.6" stroke-dasharray="2 8" opacity="0.46"/>
+    <line x1="108" y1="576" x2="452" y2="576" stroke="#E3D6F5" stroke-width="0.8" opacity="0.52"/>
+  </g>
+
+  <!-- Layer 3: Background Lavender Sprigs (soft atmospheric depth) -->
+  <g id="hero-sprig-left-back" opacity="0.60">
+    <path d="M 86 614 C 84 562, 86 508, 102 458 C 110 434, 116 416, 122 402" fill="none" stroke="url(#hero-stem-soft)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M 86 558 C 70 538, 60 516, 58 494 C 70 510, 82 528, 90 550 Z" fill="url(#hero-leaf-pale)"/>
+    <path d="M 90 542 C 106 522, 116 502, 122 484 C 110 502, 98 520, 88 538 Z" fill="url(#hero-leaf-pale)"/>
+    <g opacity="0.88">
+      <ellipse cx="96" cy="472" rx="4.0" ry="7.6" transform="rotate(-24 96 472)" fill="url(#hero-bud-mid)"/>
+      <ellipse cx="109" cy="476" rx="3.8" ry="7.2" transform="rotate(34 109 476)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="102" cy="462" rx="3.8" ry="7.2" transform="rotate(14 102 462)" fill="#C7B1E6"/>
+      <ellipse cx="102" cy="452" rx="3.9" ry="7.2" transform="rotate(-18 102 452)" fill="url(#hero-bud-mid)"/>
+      <ellipse cx="116" cy="456" rx="3.6" ry="6.8" transform="rotate(36 116 456)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="109" cy="442" rx="3.8" ry="7.0" transform="rotate(16 109 442)" fill="#E3D6F5"/>
+      <ellipse cx="109" cy="432" rx="3.4" ry="6.6" transform="rotate(-16 109 432)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="120" cy="434" rx="3.2" ry="6.2" transform="rotate(34 120 434)" fill="#C7B1E6"/>
+      <ellipse cx="114" cy="420" rx="3.0" ry="6.0" transform="rotate(-10 114 420)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="123" cy="418" rx="2.8" ry="5.6" transform="rotate(28 123 418)" fill="#E3D6F5"/>
+      <ellipse cx="118" cy="408" rx="2.5" ry="5.4" transform="rotate(14 118 408)" fill="#C7B1E6"/>
+      <ellipse cx="122" cy="398" rx="2.1" ry="4.8" transform="rotate(18 122 398)" fill="#E3D6F5"/>
+    </g>
+  </g>
+
+  <g id="hero-sprig-right-back" opacity="0.52">
+    <path d="M 476 614 C 474 568, 466 520, 448 474 C 442 458, 438 446, 434 434" fill="none" stroke="url(#hero-stem-soft)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M 472 562 C 488 542, 498 520, 498 498 C 488 514, 476 534, 470 554 Z" fill="url(#hero-leaf-pale)"/>
+    <path d="M 466 534 C 450 516, 438 496, 432 478 C 446 494, 458 512, 468 530 Z" fill="url(#hero-leaf-pale)"/>
+    <g>
+      <ellipse cx="458" cy="492" rx="3.8" ry="7.2" transform="rotate(26 458 492)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="445" cy="494" rx="3.8" ry="7.0" transform="rotate(-32 445 494)" fill="#C7B1E6"/>
+      <ellipse cx="452" cy="478" rx="3.5" ry="6.8" transform="rotate(-14 452 478)" fill="#E3D6F5"/>
+      <ellipse cx="441" cy="474" rx="3.4" ry="6.6" transform="rotate(-30 441 474)" fill="url(#hero-bud-pale)"/>
+      <ellipse cx="449" cy="462" rx="3.2" ry="6.2" transform="rotate(22 449 462)" fill="#C7B1E6"/>
+      <ellipse cx="438" cy="456" rx="3.0" ry="6.0" transform="rotate(-24 438 456)" fill="#E3D6F5"/>
+      <ellipse cx="443" cy="446" rx="2.6" ry="5.4" transform="rotate(14 443 446)" fill="#C7B1E6"/>
+      <ellipse cx="435" cy="436" rx="2.2" ry="5.0" transform="rotate(-16 435 436)" fill="#E3D6F5"/>
+    </g>
+  </g>
+
+  <!-- Soft ground foliage blades -->
+  <g opacity="0.46">
+    <path d="M 148 614 C 142 578, 126 544, 104 514 C 120 546, 132 580, 136 614 Z" fill="url(#hero-leaf-pale)"/>
+    <path d="M 412 614 C 420 578, 434 548, 452 522 C 436 552, 424 582, 422 614 Z" fill="url(#hero-leaf-pale)"/>
+    <path d="M 164 614 C 176 584, 198 558, 224 538 C 198 564, 180 588, 174 614 Z" fill="url(#hero-leaf-pale)"/>
+    <path d="M 386 614 C 378 590, 362 566, 340 548 C 362 570, 376 592, 380 614 Z" fill="url(#hero-leaf-pale)"/>
+  </g>
+
+  <!-- Layer 4: Foreground Lavender Sprigs cradling the butterfly with generous breathing room -->
+  <g id="hero-sprig-left-main">
+    <path d="M 124 614 C 118 554, 120 500, 140 446 C 148 422, 156 402, 164 384" fill="none" stroke="url(#hero-stem-dark)" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M 123 614 C 117 554, 119 500, 139 446" fill="none" stroke="#C7B1E6" stroke-width="0.45" opacity="0.42"/>
+    <path d="M 120 562 C 98 540, 82 512, 76 486 C 94 508, 110 532, 124 556 Z" fill="url(#hero-leaf-grad)"/>
+    <path d="M 120 562 C 102 538, 86 512, 78 490" fill="none" stroke="#44206B" stroke-width="0.55" opacity="0.32"/>
+    <path d="M 124 544 C 148 522, 168 498, 178 474 C 158 496, 138 518, 122 540 Z" fill="url(#hero-leaf-grad)"/>
+    <path d="M 124 544 C 144 522, 162 498, 176 478" fill="none" stroke="#44206B" stroke-width="0.55" opacity="0.30"/>
+    <path d="M 128 508 C 110 490, 96 470, 92 448 C 106 466, 118 484, 130 504 Z" fill="url(#hero-leaf-grad)" opacity="0.88"/>
+    <path d="M 134 494 C 152 478, 170 460, 180 442 C 162 458, 146 476, 132 490 Z" fill="url(#hero-leaf-grad)" opacity="0.84"/>
+    <!-- Lush tapered lavender blossom spike -->
+    <g>
+      <ellipse cx="131" cy="462" rx="5.0" ry="9.4" transform="rotate(-24 131 462)" fill="url(#hero-bud-rich)" opacity="0.90"/>
+      <ellipse cx="147" cy="468" rx="4.7" ry="9.0" transform="rotate(36 147 468)" fill="url(#hero-bud-rich)" opacity="0.84"/>
+      <ellipse cx="139" cy="456" rx="4.6" ry="8.8" transform="rotate(14 139 456)" fill="url(#hero-bud-mid)" opacity="0.94"/>
+      <ellipse cx="134" cy="442" rx="4.7" ry="9.0" transform="rotate(-22 134 442)" fill="url(#hero-bud-rich)" opacity="0.92"/>
+      <ellipse cx="154" cy="448" rx="4.6" ry="8.6" transform="rotate(36 154 448)" fill="url(#hero-bud-mid)" opacity="0.86"/>
+      <ellipse cx="144" cy="436" rx="4.4" ry="8.4" transform="rotate(18 144 436)" fill="#C7B1E6" opacity="0.92"/>
+      <ellipse cx="141" cy="424" rx="4.4" ry="8.4" transform="rotate(-18 141 424)" fill="url(#hero-bud-rich)" opacity="0.90"/>
+      <ellipse cx="159" cy="428" rx="4.2" ry="8.0" transform="rotate(34 159 428)" fill="url(#hero-bud-mid)" opacity="0.86"/>
+      <ellipse cx="149" cy="416" rx="4.0" ry="7.6" transform="rotate(20 149 416)" fill="#E3D6F5" opacity="0.90"/>
+      <ellipse cx="149" cy="406" rx="3.9" ry="7.4" transform="rotate(-16 149 406)" fill="url(#hero-bud-mid)" opacity="0.92"/>
+      <ellipse cx="163" cy="409" rx="3.6" ry="7.0" transform="rotate(34 163 409)" fill="url(#hero-bud-pale)" opacity="0.88"/>
+      <ellipse cx="155" cy="396" rx="3.3" ry="6.8" transform="rotate(18 155 396)" fill="#C7B1E6" opacity="0.92"/>
+      <ellipse cx="156" cy="388" rx="3.0" ry="6.4" transform="rotate(-12 156 388)" fill="url(#hero-bud-mid)" opacity="0.88"/>
+      <ellipse cx="167" cy="390" rx="2.8" ry="6.0" transform="rotate(32 167 390)" fill="url(#hero-bud-pale)" opacity="0.86"/>
+      <ellipse cx="161" cy="379" rx="2.5" ry="5.6" transform="rotate(20 161 379)" fill="#E3D6F5" opacity="0.92"/>
+      <ellipse cx="166" cy="371" rx="2.1" ry="5.2" transform="rotate(22 166 371)" fill="#C7B1E6" opacity="0.86"/>
+      <circle cx="138" cy="451" r="1.2" fill="#FFFFFF" opacity="0.58"/>
+      <circle cx="148" cy="412" r="1.1" fill="#FFFFFF" opacity="0.62"/>
+      <circle cx="160" cy="376" r="0.9" fill="#FFFFFF" opacity="0.66"/>
+    </g>
+  </g>
+
+  <g id="hero-sprig-right-main">
+    <path d="M 432 614 C 436 558, 430 504, 408 452 C 398 428, 390 408, 384 388" fill="none" stroke="url(#hero-stem-dark)" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 433 614 C 437 558, 431 504, 409 452" fill="none" stroke="#C7B1E6" stroke-width="0.4" opacity="0.4"/>
+    <path d="M 432 560 C 454 538, 472 512, 478 486 C 460 508, 444 530, 428 554 Z" fill="url(#hero-leaf-grad)"/>
+    <path d="M 432 560 C 450 536, 466 510, 476 488" fill="none" stroke="#44206B" stroke-width="0.5" opacity="0.30"/>
+    <path d="M 426 534 C 402 514, 382 488, 370 464 C 390 486, 410 508, 428 530 Z" fill="url(#hero-leaf-grad)"/>
+    <path d="M 426 534 C 406 512, 388 488, 372 468" fill="none" stroke="#44206B" stroke-width="0.5" opacity="0.30"/>
+    <path d="M 418 498 C 438 482, 452 460, 458 438 C 444 456, 430 476, 416 494 Z" fill="url(#hero-leaf-grad)" opacity="0.86"/>
+    <g>
+      <ellipse cx="416" cy="466" rx="4.6" ry="8.8" transform="rotate(24 416 466)" fill="url(#hero-bud-rich)" opacity="0.88"/>
+      <ellipse cx="400" cy="472" rx="4.5" ry="8.6" transform="rotate(-34 400 472)" fill="url(#hero-bud-rich)" opacity="0.84"/>
+      <ellipse cx="409" cy="458" rx="4.3" ry="8.2" transform="rotate(-14 409 458)" fill="url(#hero-bud-mid)" opacity="0.92"/>
+      <ellipse cx="412" cy="446" rx="4.3" ry="8.2" transform="rotate(22 412 446)" fill="url(#hero-bud-rich)" opacity="0.90"/>
+      <ellipse cx="394" cy="450" rx="4.1" ry="7.8" transform="rotate(-34 394 450)" fill="url(#hero-bud-mid)" opacity="0.84"/>
+      <ellipse cx="404" cy="438" rx="4.0" ry="7.6" transform="rotate(-18 404 438)" fill="#C7B1E6" opacity="0.92"/>
+      <ellipse cx="404" cy="426" rx="4.0" ry="7.6" transform="rotate(18 404 426)" fill="url(#hero-bud-mid)" opacity="0.92"/>
+      <ellipse cx="388" cy="428" rx="3.7" ry="7.2" transform="rotate(-32 388 428)" fill="url(#hero-bud-pale)" opacity="0.86"/>
+      <ellipse cx="397" cy="416" rx="3.5" ry="6.8" transform="rotate(-14 397 416)" fill="#E3D6F5" opacity="0.90"/>
+      <ellipse cx="396" cy="406" rx="3.2" ry="6.4" transform="rotate(16 396 406)" fill="url(#hero-bud-mid)" opacity="0.88"/>
+      <ellipse cx="384" cy="406" rx="2.9" ry="5.8" transform="rotate(-28 384 406)" fill="url(#hero-bud-pale)" opacity="0.86"/>
+      <ellipse cx="390" cy="395" rx="2.6" ry="5.6" transform="rotate(-16 390 395)" fill="#C7B1E6" opacity="0.90"/>
+      <ellipse cx="384" cy="384" rx="2.1" ry="5.0" transform="rotate(-18 384 384)" fill="#E3D6F5" opacity="0.86"/>
+      <circle cx="408" cy="453" r="1.1" fill="#FFFFFF" opacity="0.56"/>
+      <circle cx="396" cy="412" r="1.0" fill="#FFFFFF" opacity="0.62"/>
+    </g>
+  </g>
+
+  <!-- Layer 5: Soft Shadow Halo Behind Ascending Butterfly -->
+  <ellipse cx="298" cy="260" rx="146" ry="118" transform="rotate(18 298 260)" fill="url(#hero-wing-shadow)"/>
+
+  <!-- Layer 6: Main Centerpiece Butterfly in Graceful Upward-Right Flight -->
+  <g id="hero-butterfly" transform="translate(292 244) rotate(18) scale(0.92)">
+
+    <!-- Whisper-thin offset continuous-line echo behind wings -->
+    <g fill="none" stroke="#44206B" stroke-linecap="round" opacity="0.30">
+      <path d="M -8 -24 C -44 -76, -120 -126, -172 -114 C -200 -106, -206 -76, -196 -42" stroke-width="0.9"/>
+      <path d="M 10 -24 C 42 -76, 102 -124, 148 -113 C 172 -106, 178 -76, 169 -44" stroke-width="0.85"/>
+      <path d="M -126 106 C -114 126, -92 146, -68 156 C -50 164, -30 158, -22 140" stroke-width="0.8"/>
+      <path d="M 108 106 C 97 126, 79 144, 58 154" stroke-width="0.75"/>
+    </g>
+
+    <!-- Left Hindwing -->
+    <g id="hero-hw-left">
+      <path d="M -3 6 C -34 14, -90 22, -118 42 C -138 56, -138 82, -122 102 C -110 118, -94 134, -76 144 C -60 152, -40 150, -30 134 C -18 114, -16 88, -11 60 C -8 40, -5 20, -3 6 Z" fill="url(#hero-hw-left-base)"/>
+      <g clip-path="url(#hero-clip-hw-left)">
+        <!-- Seamless wet-on-wet radial watercolor blooms -->
+        <ellipse cx="-26" cy="40" rx="68" ry="48" fill="url(#hero-wing-glow-l)"/>
+        <ellipse cx="-78" cy="96" rx="72" ry="56" fill="url(#hero-wash-wisteria)"/>
+        <ellipse cx="-82" cy="134" rx="82" ry="46" fill="url(#hero-wash-plum)"/>
+        <ellipse cx="-42" cy="68" rx="46" ry="62" transform="rotate(-18 -42 68)" fill="url(#hero-wash-lilac)"/>
+        <rect x="-148" y="0" width="150" height="162" fill="url(#hero-hw-rim-l)"/>
+        <!-- Subtle overlap shadow tucked directly under forewing -->
+        <ellipse cx="-62" cy="18" rx="64" ry="20" fill="url(#hero-fw-overlap-l)"/>
+        <!-- Fine delicate venation -->
+        <g fill="none" stroke="#44206B" stroke-linecap="round" opacity="0.30">
+          <path d="M -6 16 C -30 28, -56 44, -84 52" stroke-width="1.15"/>
+          <path d="M -8 22 C -36 32, -80 34, -118 44" stroke-width="0.95"/>
+          <path d="M -12 34 C -46 46, -92 56, -132 68" stroke-width="1"/>
+          <path d="M -14 42 C -46 60, -90 80, -126 98" stroke-width="1.05"/>
+          <path d="M -14 50 C -38 78, -70 112, -96 136" stroke-width="0.95"/>
+          <path d="M -12 58 C -26 92, -46 122, -62 148" stroke-width="0.9"/>
+          <path d="M -10 66 C -18 96, -24 120, -30 136" stroke-width="0.85"/>
+          <path d="M -68 48 C -56 60, -48 72, -46 82" stroke-width="0.9" opacity="0.72"/>
+        </g>
+        <!-- Wing-margin highlight dots -->
+        <g fill="#FFFFFF">
+          <circle cx="-118" cy="54" r="2.1" opacity="0.62"/>
+          <circle cx="-122" cy="74" r="2.5" opacity="0.72"/>
+          <circle cx="-112" cy="96" r="2.8" opacity="0.78"/>
+          <circle cx="-94" cy="118" r="2.6" opacity="0.76"/>
+          <circle cx="-72" cy="134" r="2.4" opacity="0.72"/>
+          <circle cx="-48" cy="138" r="2.0" opacity="0.66"/>
+        </g>
+      </g>
+      <path d="M -3 6 C -34 14, -90 22, -118 42 C -138 56, -138 82, -122 102 C -110 118, -94 134, -76 144 C -60 152, -40 150, -30 134 C -18 114, -16 88, -11 60 C -8 40, -5 20, -3 6 Z" fill="none" stroke="#2D1647" stroke-width="1.15" opacity="0.76"/>
+    </g>
+
+    <!-- Right Hindwing (3/4 perspective depth) -->
+    <g id="hero-hw-right">
+      <path d="M 3 6 C 29 14, 76 22, 100 42 C 118 56, 118 82, 104 102 C 94 118, 80 134, 65 144 C 51 152, 34 150, 26 134 C 15 114, 13 88, 9 60 C 7 40, 5 20, 3 6 Z" fill="url(#hero-hw-right-base)"/>
+      <g clip-path="url(#hero-clip-hw-right)">
+        <ellipse cx="22" cy="40" rx="58" ry="44" fill="url(#hero-wing-glow-r)"/>
+        <ellipse cx="66" cy="96" rx="62" ry="52" fill="url(#hero-wash-wisteria)"/>
+        <ellipse cx="68" cy="134" rx="70" ry="46" fill="url(#hero-wash-plum)"/>
+        <ellipse cx="36" cy="68" rx="40" ry="58" transform="rotate(16 36 68)" fill="url(#hero-wash-lilac)"/>
+        <rect x="-2" y="0" width="128" height="162" fill="url(#hero-hw-rim-r)"/>
+        <ellipse cx="52" cy="18" rx="54" ry="20" fill="url(#hero-fw-overlap-l)"/>
+        <g fill="none" stroke="#44206B" stroke-linecap="round" opacity="0.32">
+          <path d="M 5 16 C 26 28, 48 44, 72 52" stroke-width="1.1"/>
+          <path d="M 6 22 C 30 32, 68 34, 100 44" stroke-width="0.9"/>
+          <path d="M 10 34 C 39 46, 78 56, 112 68" stroke-width="0.95"/>
+          <path d="M 12 42 C 39 60, 76 80, 106 98" stroke-width="1"/>
+          <path d="M 12 50 C 32 78, 59 112, 82 136" stroke-width="0.9"/>
+          <path d="M 10 58 C 22 92, 39 122, 52 148" stroke-width="0.85"/>
+          <path d="M 58 48 C 48 60, 41 72, 39 82" stroke-width="0.85" opacity="0.72"/>
+        </g>
+        <g fill="#FAF7FE">
+          <circle cx="100" cy="54" r="1.9" opacity="0.60"/>
+          <circle cx="104" cy="74" r="2.2" opacity="0.70"/>
+          <circle cx="95" cy="96" r="2.4" opacity="0.76"/>
+          <circle cx="80" cy="118" r="2.2" opacity="0.72"/>
+          <circle cx="61" cy="134" r="2.0" opacity="0.68"/>
+          <circle cx="40" cy="138" r="1.8" opacity="0.62"/>
+        </g>
+      </g>
+      <path d="M 3 6 C 29 14, 76 22, 100 42 C 118 56, 118 82, 104 102 C 94 118, 80 134, 65 144 C 51 152, 34 150, 26 134 C 15 114, 13 88, 9 60 C 7 40, 5 20, 3 6 Z" fill="none" stroke="#2D1647" stroke-width="1.15" opacity="0.78"/>
+    </g>
+
+    <!-- Left Forewing (majestic sweeping primary wing) -->
+    <g id="hero-fw-left">
+      <path d="M -3 -16 C -34 -66, -110 -116, -162 -106 C -188 -101, -196 -74, -188 -46 C -183 -28, -172 -12, -164 0 C -154 14, -138 25, -120 31 C -104 36, -86 38, -68 32 C -44 24, -20 15, -3 5 Z" fill="url(#hero-fw-left-base)"/>
+      <g clip-path="url(#hero-clip-fw-left)">
+        <!-- Seamless wet-on-wet radial watercolor blooms -->
+        <ellipse cx="-46" cy="-16" rx="94" ry="62" transform="rotate(24 -46 -16)" fill="url(#hero-wing-glow-l)"/>
+        <ellipse cx="-116" cy="-42" rx="86" ry="58" transform="rotate(28 -116 -42)" fill="url(#hero-wash-lilac)"/>
+        <ellipse cx="-102" cy="18" rx="74" ry="42" transform="rotate(8 -102 18)" fill="url(#hero-wash-wisteria)"/>
+        <ellipse cx="-170" cy="-68" rx="68" ry="64" fill="url(#hero-wash-plum)"/>
+        <rect x="-206" y="-120" width="210" height="168" fill="url(#hero-wing-edge-l)"/>
+        <!-- Soft luminous discal cell bloom -->
+        <ellipse cx="-66" cy="-26" rx="52" ry="20" transform="rotate(24 -66 -26)" fill="url(#hero-wing-glow-l)"/>
+        <!-- Fine-line anatomical venation -->
+        <g fill="none" stroke="#44206B" stroke-linecap="round" opacity="0.32">
+          <path d="M -8 -14 C -48 -46, -98 -74, -156 -98" stroke-width="1.25"/>
+          <path d="M -14 -10 C -48 -28, -84 -42, -114 -44" stroke-width="1.15"/>
+          <path d="M -10 -2 C -46 -4, -84 -4, -110 -12" stroke-width="1.05"/>
+          <path d="M -114 -44 C -138 -62, -162 -76, -184 -86" stroke-width="0.95"/>
+          <path d="M -114 -44 C -140 -52, -166 -58, -190 -58" stroke-width="0.95"/>
+          <path d="M -112 -32 C -140 -34, -168 -32, -188 -26" stroke-width="0.95"/>
+          <path d="M -110 -22 C -136 -18, -158 -10, -174 -2" stroke-width="0.9"/>
+          <path d="M -110 -12 C -130 -2, -148 10, -156 22" stroke-width="0.9"/>
+          <path d="M -100 -4 C -114 8, -124 22, -128 34" stroke-width="0.9"/>
+          <path d="M -16 4 C -48 14, -76 22, -98 34" stroke-width="0.92"/>
+          <path d="M -114 -44 C -110 -32, -108 -22, -110 -12" stroke-width="0.9" opacity="0.72"/>
+        </g>
+        <!-- Luminous outer margin pearl dots -->
+        <g fill="#FFFFFF">
+          <circle cx="-170" cy="-94" r="3.4" opacity="0.82"/>
+          <circle cx="-154" cy="-96" r="2.1" opacity="0.62"/>
+          <circle cx="-181" cy="-76" r="2.8" opacity="0.78"/>
+          <circle cx="-180" cy="-54" r="2.5" opacity="0.74"/>
+          <circle cx="-171" cy="-30" r="2.6" opacity="0.74"/>
+          <circle cx="-156" cy="-6" r="2.5" opacity="0.70"/>
+          <circle cx="-136" cy="14" r="2.4" opacity="0.66"/>
+          <circle cx="-112" cy="24" r="2.0" opacity="0.58"/>
+          <circle cx="-158" cy="-80" r="1.4" opacity="0.55"/>
+          <circle cx="-164" cy="-42" r="1.5" opacity="0.56"/>
+        </g>
+      </g>
+      <path d="M -3 -16 C -34 -66, -110 -116, -162 -106 C -188 -101, -196 -74, -188 -46 C -183 -28, -172 -12, -164 0 C -154 14, -138 25, -120 31 C -104 36, -86 38, -68 32 C -44 24, -20 15, -3 5 Z" fill="none" stroke="#2D1647" stroke-width="1.25" opacity="0.84"/>
+    </g>
+
+    <!-- Right Forewing (gracefully foreshortened for 3/4 depth) -->
+    <g id="hero-fw-right">
+      <path d="M 3 -16 C 30 -66, 94 -116, 138 -106 C 160 -101, 168 -74, 160 -46 C 156 -28, 147 -12, 140 0 C 132 14, 118 25, 102 31 C 88 36, 72 38, 56 32 C 36 24, 17 15, 3 5 Z" fill="url(#hero-fw-right-base)"/>
+      <g clip-path="url(#hero-clip-fw-right)">
+        <ellipse cx="40" cy="-16" rx="82" ry="56" transform="rotate(-24 40 -16)" fill="url(#hero-wing-glow-r)"/>
+        <ellipse cx="100" cy="-42" rx="74" ry="54" transform="rotate(-28 100 -42)" fill="url(#hero-wash-lilac)"/>
+        <ellipse cx="86" cy="18" rx="64" ry="38" transform="rotate(-8 86 18)" fill="url(#hero-wash-wisteria)"/>
+        <ellipse cx="146" cy="-68" rx="60" ry="60" fill="url(#hero-wash-plum)"/>
+        <rect x="-2" y="-120" width="178" height="168" fill="url(#hero-wing-edge-r)"/>
+        <ellipse cx="56" cy="-26" rx="44" ry="18" transform="rotate(-24 56 -26)" fill="url(#hero-wing-glow-r)"/>
+        <g fill="none" stroke="#44206B" stroke-linecap="round" opacity="0.34">
+          <path d="M 6 -14 C 40 -46, 84 -74, 132 -98" stroke-width="1.2"/>
+          <path d="M 12 -10 C 40 -28, 72 -42, 98 -44" stroke-width="1.1"/>
+          <path d="M 8 -2 C 40 -4, 72 -4, 94 -12" stroke-width="1"/>
+          <path d="M 98 -44 C 118 -62, 138 -76, 156 -86" stroke-width="0.9"/>
+          <path d="M 98 -44 C 120 -52, 142 -58, 162 -58" stroke-width="0.9"/>
+          <path d="M 96 -32 C 120 -34, 143 -32, 160 -26" stroke-width="0.9"/>
+          <path d="M 94 -22 C 116 -18, 134 -10, 148 -2" stroke-width="0.85"/>
+          <path d="M 94 -12 C 112 -2, 126 10, 133 22" stroke-width="0.85"/>
+          <path d="M 85 -4 C 98 8, 106 22, 109 34" stroke-width="0.85"/>
+          <path d="M 14 4 C 40 14, 65 22, 84 34" stroke-width="0.9"/>
+          <path d="M 98 -44 C 94 -32, 92 -22, 94 -12" stroke-width="0.85" opacity="0.72"/>
+        </g>
+        <g fill="#FAF7FE">
+          <circle cx="144" cy="-94" r="3.0" opacity="0.80"/>
+          <circle cx="131" cy="-96" r="1.9" opacity="0.60"/>
+          <circle cx="154" cy="-76" r="2.5" opacity="0.76"/>
+          <circle cx="153" cy="-54" r="2.3" opacity="0.72"/>
+          <circle cx="146" cy="-30" r="2.4" opacity="0.72"/>
+          <circle cx="133" cy="-6" r="2.2" opacity="0.68"/>
+          <circle cx="116" cy="14" r="2.2" opacity="0.64"/>
+          <circle cx="96" cy="24" r="1.9" opacity="0.56"/>
+        </g>
+      </g>
+      <path d="M 3 -16 C 30 -66, 94 -116, 138 -106 C 160 -101, 168 -74, 160 -46 C 156 -28, 147 -12, 140 0 C 132 14, 118 25, 102 31 C 88 36, 72 38, 56 32 C 36 24, 17 15, 3 5 Z" fill="none" stroke="#2D1647" stroke-width="1.25" opacity="0.86"/>
+    </g>
+
+    <!-- Delicate Wing-Root Anchor Shadows -->
+    <ellipse cx="-5.5" cy="-4" rx="5.5" ry="20" fill="#44206B" opacity="0.22"/>
+    <ellipse cx="5.5" cy="-4" rx="5.5" ry="20" fill="#44206B" opacity="0.22"/>
+
+    <!-- Butterfly Antennae, Head, Thorax & Abdomen -->
+    <g id="hero-butterfly-body">
+      <path d="M -3 -34 C -8 -58, -18 -78, -32 -88 C -40 -94, -48 -90, -45 -82" fill="none" stroke="#2D1647" stroke-width="1.25" stroke-linecap="round"/>
+      <ellipse cx="-44.5" cy="-82" rx="2.4" ry="3.6" transform="rotate(-26 -44.5 -82)" fill="#2D1647"/>
+      <path d="M 3 -34 C 9 -58, 22 -76, 36 -86 C 44 -92, 51 -88, 48 -80" fill="none" stroke="#2D1647" stroke-width="1.25" stroke-linecap="round"/>
+      <ellipse cx="47.5" cy="-80" rx="2.4" ry="3.6" transform="rotate(26 47.5 -80)" fill="#2D1647"/>
+      <path d="M -3.8 8 C -6.0 24, -6.2 44, -4.4 64 C -3.4 76, -1.6 84, 0 84 C 1.6 84, 3.4 76, 4.4 64 C 6.2 44, 6.0 24, 3.8 8 Z" fill="url(#hero-body-grad)"/>
+      <g fill="none" stroke="#C7B1E6" stroke-width="0.7" opacity="0.34" stroke-linecap="round">
+        <path d="M -4.2 22 Q 0 24.5 4.2 22"/>
+        <path d="M -5.0 34 Q 0 36.5 5.0 34"/>
+        <path d="M -4.8 46 Q 0 48.5 4.8 46"/>
+        <path d="M -4.0 58 Q 0 60 4.0 58"/>
+        <path d="M -2.8 69 Q 0 70.6 2.8 69"/>
+      </g>
+      <ellipse cx="0" cy="-9" rx="7.0" ry="17.5" fill="url(#hero-body-grad)"/>
+      <path d="M -2.4 -21 C -4 -14, -4 -2, -2.4 4" fill="none" stroke="#A480CF" stroke-width="1.15" stroke-linecap="round" opacity="0.36"/>
+      <ellipse cx="0" cy="-29.5" rx="5.2" ry="5.0" fill="#2D1647"/>
+      <ellipse cx="-1.6" cy="-31.2" rx="1.6" ry="1.4" fill="#C7B1E6" opacity="0.45"/>
+    </g>
+  </g>
+
+  <!-- Layer 7: Atmospheric Drifting Lavender Petal Specks & Glowing Bokeh Dots -->
+  <g id="hero-atmosphere">
+    <circle cx="436" cy="108" r="9.5" fill="#E3D6F5" opacity="0.42"/>
+    <circle cx="412" cy="140" r="4.5" fill="#C7B1E6" opacity="0.48"/>
+    <circle cx="468" cy="172" r="6.2" fill="#E3D6F5" opacity="0.38"/>
+    <circle cx="118" cy="178" r="7.5" fill="#E3D6F5" opacity="0.44"/>
+    <circle cx="146" cy="142" r="3.2" fill="#A480CF" opacity="0.36"/>
+    <circle cx="384" cy="92" r="2.8" fill="#A480CF" opacity="0.42"/>
+    <circle cx="448" cy="218" r="2.4" fill="#C7B1E6" opacity="0.52"/>
+    <circle cx="106" cy="288" r="3.0" fill="#C7B1E6" opacity="0.45"/>
+    <circle cx="242" cy="104" r="3.8" fill="#FFFFFF" opacity="0.72"/>
+    <circle cx="348" cy="134" r="2.2" fill="#FFFFFF" opacity="0.76"/>
+    <circle cx="268" cy="404" r="3.4" fill="#E3D6F5" opacity="0.62"/>
+    <circle cx="318" cy="438" r="2.6" fill="#C7B1E6" opacity="0.48"/>
+    <circle cx="222" cy="462" r="4.2" fill="#E3D6F5" opacity="0.42"/>
+    <circle cx="294" cy="476" r="2.0" fill="#A480CF" opacity="0.34"/>
+    <ellipse cx="426" cy="124" rx="2.0" ry="4.4" transform="rotate(34 426 124)" fill="#C7B1E6" opacity="0.62"/>
+    <ellipse cx="394" cy="158" rx="1.6" ry="3.8" transform="rotate(52 394 158)" fill="#A480CF" opacity="0.46"/>
+    <ellipse cx="458" cy="144" rx="1.4" ry="3.2" transform="rotate(18 458 144)" fill="#E3D6F5" opacity="0.72"/>
+    <ellipse cx="224" cy="368" rx="1.8" ry="4.0" transform="rotate(-28 224 368)" fill="#C7B1E6" opacity="0.54"/>
+    <ellipse cx="352" cy="360" rx="1.6" ry="3.6" transform="rotate(42 352 360)" fill="#A480CF" opacity="0.44"/>
+    <ellipse cx="298" cy="400" rx="1.4" ry="3.2" transform="rotate(-16 298 400)" fill="#C7B1E6" opacity="0.48"/>
+    <ellipse cx="136" cy="230" rx="1.5" ry="3.4" transform="rotate(26 136 230)" fill="#C7B1E6" opacity="0.46"/>
+    <ellipse cx="468" cy="292" rx="1.7" ry="3.8" transform="rotate(-38 468 292)" fill="#E3D6F5" opacity="0.64"/>
+    <circle cx="440" cy="92" r="1.4" fill="#FFFFFF" opacity="0.82"/>
+    <circle cx="456" cy="120" r="1.2" fill="#A480CF" opacity="0.54"/>
+    <circle cx="372" cy="80" r="1.6" fill="#C7B1E6" opacity="0.68"/>
+  </g>
+</svg>

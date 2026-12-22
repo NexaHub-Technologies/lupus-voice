@@ -1,0 +1,178 @@
+@layer reset, tokens, base, layout, components, sections, motion;
+
+@layer tokens {
+  :root {
+    /* =====================================================================
+       Tier 1: Brand & Palette Color Tokens — The Lupus Voice
+       ===================================================================== */
+
+    /* Deep Purple (Primary Brand) */
+    --color-plum-950: #1E102F; /* Primary ink on light surfaces (17.94:1 on #FFFFFF, 16.92:1 on #FAF7FE) */
+    --color-plum-900: #2D1647; /* Footer & vision dark card surface (15.94:1 with #FFFFFF) */
+    --color-plum-800: #44206B; /* Primary CTA fill & strong brand accent (12.61:1 with #FFFFFF) */
+    --color-plum-700: #5B2C8E; /* Primary CTA hover, accent-color, active borders (9.56:1 with #FFFFFF) */
+    --color-plum-600: #7442AB; /* Active tab indicator, subtle accent (6.75:1 on #FFFFFF) */
+
+    /* Lavender (Empathy & Soft Surfaces) */
+    --color-lavender-400: #A480CF; /* Decorative borders/accents on #2D1647 (4.99:1 on #2D1647) */
+    --color-lavender-300: #C7B1E6; /* Soft accent text/eyebrows on #2D1647 (8.24:1 on #2D1647) */
+    --color-lavender-200: #E3D6F5; /* Soft badge/pill fills, dividers (11.54:1 on #2D1647) */
+    --color-lavender-100: #F3ECFC; /* Alternating calm section surface, tinted cards */
+    --color-lavender-50: #FAF7FE;  /* Whisper-lavender page canvas (softer on photosensitive eyes) */
+
+    /* White & Calm Neutrals */
+    --color-white: #FFFFFF;
+    --color-ink-secondary: #4E425F; /* Secondary body copy (9.26:1 on #FFFFFF, 8.73:1 on #FAF7FE) */
+    --color-ink-subtle: #685B7B;    /* Helper hints, captions (6.23:1 on #FFFFFF, 5.87:1 on #FAF7FE) */
+    --color-border-subtle: #DDD2EC; /* Soft card/section hairlines (decorative) */
+    --color-border-control: #7D6D94; /* Form input borders (4.68:1 on #FFFFFF, 4.41:1 on #FAF7FE) */
+
+    /* Semantic Feedback & Focus */
+    --color-error: #B42348;           /* Error text, icons & borders (6.41:1 on #FFFFFF, 5.86:1 on #FDF2F5) */
+    --color-error-bg: #FDF2F5;        /* Soft blush error alert surface */
+    --color-success: #1E6B4B;         /* Success text, icons & borders (6.44:1 on #FFFFFF, 5.99:1 on #EFF9F4) */
+    --color-success-bg: #EFF9F4;      /* Soft mint success alert surface */
+    --color-focus-ring: #5B2C8E;      /* Visible focus ring on light surfaces (9.56:1 on #FFFFFF) */
+    --color-focus-ring-dark: #E3D6F5; /* Visible focus ring on dark surfaces (11.54:1 on #2D1647) */
+
+    /* =====================================================================
+       Typography Tokens
+       ===================================================================== */
+    --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+    /* Fluid type scale (each clamp keeps max <= 2.5x min for WCAG 1.4.4 zoom) */
+    --text-display: clamp(2.5rem, 5.2vw, 4.15rem);
+    --text-h2: clamp(1.85rem, 3.5vw, 2.75rem);
+    --text-h3: clamp(1.2rem, 1.8vw, 1.42rem);
+    --text-lead: clamp(1.0625rem, 1.35vw, 1.2rem);
+    --text-body: 1.0625rem;
+    --text-sm: 0.9375rem;
+    --text-xs: 0.8125rem;
+
+    /* Unitless line-heights for proportional scaling & WCAG 1.4.12 text spacing */
+    --leading-display: 1.08;
+    --leading-h2: 1.16;
+    --leading-h3: 1.3;
+    --leading-lead: 1.68;
+    --leading-body: 1.7;
+
+    /* Letter spacing */
+    --tracking-display: -0.025em;
+    --tracking-h2: -0.02em;
+    --tracking-h3: -0.01em;
+    --tracking-eyebrow: 0.08em;
+
+    /* Font weights */
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+
+    /* =====================================================================
+       Fluid Spacing Scale
+       ===================================================================== */
+    --space-1: 0.25rem;                         /* 4px */
+    --space-2: 0.5rem;                          /* 8px */
+    --space-3: 0.75rem;                         /* 12px */
+    --space-4: 1rem;                            /* 16px */
+    --space-5: 1.25rem;                         /* 20px */
+    --space-6: 1.5rem;                          /* 24px */
+    --space-7: 1.75rem;                         /* 28px */
+    --space-8: 2rem;                            /* 32px */
+    --space-9: 2.25rem;                         /* 36px */
+    --space-10: 2.5rem;                         /* 40px */
+    --space-11: 2.75rem;                        /* 44px */
+    --space-12: clamp(2.5rem, 3.6vw, 3rem);     /* 40px -> 48px */
+    --space-14: clamp(2.75rem, 4.4vw, 3.5rem);  /* 44px -> 56px */
+    --space-16: clamp(3rem, 5.2vw, 4rem);       /* 48px -> 64px */
+    --space-20: clamp(3.5rem, 6.5vw, 5rem);     /* 56px -> 80px */
+    --space-24: clamp(4.25rem, 8vw, 6rem);      /* 68px -> 96px */
+    --section-py: clamp(4.25rem, 8vw, 7rem);    /* Standard vertical section rhythm */
+
+    /* =====================================================================
+       Layout & Container Tokens
+       ===================================================================== */
+    --container-max: 72rem;
+    --container-narrow: 46rem;
+    --container-gutter: clamp(1.25rem, 4vw, 2.5rem);
+
+    /* =====================================================================
+       Radii Tokens
+       ===================================================================== */
+    --radius-sm: 0.5rem;
+    --radius-md: 0.875rem;
+    --radius-lg: 1.25rem;
+    --radius-xl: 1.75rem;
+    --radius-pill: 9999px;
+
+    /* =====================================================================
+       Elevation Tokens (tinted gently with #2D1647 plum)
+       ===================================================================== */
+    --shadow-xs: 0 1px 2px rgb(45 22 71 / 0.05);
+    --shadow-sm: 0 4px 14px rgb(45 22 71 / 0.06), 0 1px 3px rgb(45 22 71 / 0.04);
+    --shadow-md: 0 12px 32px rgb(45 22 71 / 0.09), 0 3px 10px rgb(45 22 71 / 0.05);
+    --shadow-lg: 0 24px 56px rgb(45 22 71 / 0.13), 0 6px 18px rgb(45 22 71 / 0.06);
+
+    /* =====================================================================
+       Motion & Transition Tokens
+       ===================================================================== */
+    --ease-gentle: cubic-bezier(0.22, 1, 0.36, 1);
+    --duration-fast: 160ms;
+    --duration-base: 260ms;
+    --duration-slow: 460ms;
+
+    /* =====================================================================
+       Z-Index Scale
+       ===================================================================== */
+    --z-base: 0;
+    --z-raised: 10;
+    --z-sticky: 40;
+    --z-header: 100;
+    --z-popover: 200;
+    --z-overlay: 300;
+    --z-skip: 400;
+  }
+
+  /* Strengthen contrast for users who explicitly request higher contrast */
+  @media (prefers-contrast: more) {
+    :root {
+      --color-plum-950: #12081F;
+      --color-plum-800: #2D1647;
+      --color-plum-700: #44206B;
+      --color-ink-secondary: #2D1647;
+      --color-ink-subtle: #44206B;
+      --color-border-subtle: #7D6D94;
+      --color-border-control: #2D1647;
+      --color-focus-ring: #1E102F;
+      --color-focus-ring-dark: #FFFFFF;
+      --shadow-xs: none;
+      --shadow-sm: none;
+      --shadow-md: none;
+      --shadow-lg: none;
+    }
+  }
+
+  /* System color fallbacks for Windows High Contrast / Forced Colors Mode */
+  @media (forced-colors: active) {
+    :root {
+      --color-plum-950: CanvasText;
+      --color-plum-900: Canvas;
+      --color-plum-800: ButtonText;
+      --color-plum-700: LinkText;
+      --color-plum-600: Highlight;
+      --color-lavender-400: CanvasText;
+      --color-lavender-300: CanvasText;
+      --color-lavender-200: Canvas;
+      --color-lavender-100: Canvas;
+      --color-lavender-50: Canvas;
+      --color-white: Canvas;
+      --color-ink-secondary: CanvasText;
+      --color-ink-subtle: CanvasText;
+      --color-border-subtle: CanvasText;
+      --color-border-control: ButtonText;
+      --color-focus-ring: Highlight;
+      --color-focus-ring-dark: Highlight;
+    }
+  }
+}

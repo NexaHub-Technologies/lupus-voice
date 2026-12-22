@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-labelledby="founder-title founder-desc">
+  <title id="founder-title">Flowing Silk Lupus Awareness Ribbon with Pressed Lavender and Butterfly</title>
+  <desc id="founder-desc">A minimalist fine-art editorial illustration of a translucent layered purple silk awareness ribbon accented by delicate pressed lavender stems and a fine-line butterfly perched along its upper-right curve.</desc>
+  <defs>
+    <!-- Soft Stationery Background -->
+    <linearGradient id="founder-bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3ECFC"/>
+      <stop offset="56%" stop-color="#FAF7FE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <radialGradient id="founder-bg-glow" cx="0.50" cy="0.48" r="0.54">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="54%" stop-color="#E3D6F5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F3ECFC" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="founder-light-beam" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sheer Organza Background Veil (feathers gently to transparent at both ends) -->
+    <linearGradient id="founder-veil-grad" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#E3D6F5" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#C7B1E6" stop-opacity="0.34"/>
+      <stop offset="78%" stop-color="#E3D6F5" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Seamless Silk Ribbon Gradients (exact userSpaceOnUse anchor at crown (258, 61) for invisible join) -->
+    <linearGradient id="founder-strand-under" gradientUnits="userSpaceOnUse" x1="258" y1="61" x2="455" y2="282">
+      <stop offset="0%" stop-color="#44206B"/>
+      <stop offset="28%" stop-color="#5B2C8E"/>
+      <stop offset="56%" stop-color="#7442AB"/>
+      <stop offset="78%" stop-color="#A480CF"/>
+      <stop offset="93%" stop-color="#C7B1E6"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="founder-strand-over" gradientUnits="userSpaceOnUse" x1="70" y1="290" x2="258" y2="61">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0.90"/>
+      <stop offset="16%" stop-color="#C7B1E6" stop-opacity="0.96"/>
+      <stop offset="40%" stop-color="#A480CF"/>
+      <stop offset="64%" stop-color="#7442AB"/>
+      <stop offset="84%" stop-color="#5B2C8E"/>
+      <stop offset="100%" stop-color="#44206B"/>
+    </linearGradient>
+
+    <!-- Soft perpendicular silk sheen to give curved matte-satin volume without sharp white lines -->
+    <linearGradient id="founder-satin-band-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#E3D6F5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <radialGradient id="founder-cross-shadow" cx="0.50" cy="0.50" r="0.50">
+      <stop offset="0%" stop-color="#2D1647" stop-opacity="0.56"/>
+      <stop offset="52%" stop-color="#44206B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#44206B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="founder-crown-glow" cx="0.50" cy="0.34" r="0.58">
+      <stop offset="0%" stop-color="#C7B1E6" stop-opacity="0.36"/>
+      <stop offset="58%" stop-color="#A480CF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Tail fade accents -->
+    <linearGradient id="founder-tail-fade-l" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#C7B1E6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C7B1E6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="founder-tail-fade-r" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#E3D6F5" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft Ground Drop Shadow -->
+    <radialGradient id="founder-ribbon-drop" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#C7B1E6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#E3D6F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E3D6F5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pressed Botanical Gradients -->
+    <linearGradient id="founder-stem-grad" x1="0" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#5B2C8E" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#7442AB" stop-opacity="0.40"/>
+    </linearGradient>
+
+    <linearGradient id="founder-leaf-grad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7442AB" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#C7B1E6" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="founder-bud-a" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7442AB"/>
+      <stop offset="100%" stop-color="#C7B1E6"/>
+    </linearGradient>
+
+    <linearGradient id="founder-bud-b" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A480CF"/>
+      <stop offset="100%" stop-color="#E3D6F5"/>
+    </linearGradient>
+
+    <!-- Delicate Butterfly Wash -->
+    <linearGradient id="founder-bf-fill" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E3D6F5" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#C7B1E6" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#A480CF" stop-opacity="0.40"/>
+    </linearGradient>
+
+    <!-- Exact Clip Paths sharing exact mathematical crown peak (258, 45) -> (258, 77) -->
+    <clipPath id="founder-clip-under">
+      <path d="M 262 45 C 216 45, 182 82, 188 134 C 194 176, 224 214, 266 248 C 318 288, 382 314, 460 288 C 468 284, 474 272, 466 262 C 414 276, 356 262, 298 218 C 254 184, 226 146, 226 116 C 226 90, 238 77, 262 77 Z"/>
+    </clipPath>
+
+    <clipPath id="founder-clip-over">
+      <path d="M 60 272 C 98 284, 146 280, 194 246 C 238 214, 270 180, 286 146 C 300 116, 292 77, 258 77 L 258 45 C 300 45, 336 82, 326 132 C 318 168, 298 194, 284 208 C 238 262, 162 326, 70 308 C 56 304, 52 284, 60 272 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Layer 1: Calm Editorial Stationery Background -->
+  <rect width="520" height="360" fill="url(#founder-bg-grad)"/>
+  <ellipse cx="262" cy="176" rx="236" ry="164" fill="url(#founder-bg-glow)"/>
+
+  <!-- Subtle diagonal fine-art light beams -->
+  <polygon points="-20,196 290,-20 356,-20 46,236" fill="url(#founder-light-beam)" opacity="0.68"/>
+  <polygon points="158,380 470,84 520,116 244,380" fill="url(#founder-light-beam)" opacity="0.46"/>
+
+  <!-- Refined stationery hairline rules -->
+  <g fill="none">
+    <path d="M 24 68 L 24 24 L 154 24" stroke="#C7B1E6" stroke-width="0.75" opacity="0.62"/>
+    <path d="M 366 336 L 496 336 L 496 292" stroke="#C7B1E6" stroke-width="0.75" opacity="0.62"/>
+    <line x1="24" y1="336" x2="220" y2="336" stroke="#E3D6F5" stroke-width="0.75" opacity="0.78"/>
+    <line x1="300" y1="24" x2="496" y2="24" stroke="#E3D6F5" stroke-width="0.75" opacity="0.78"/>
+    <line x1="42" y1="180" x2="108" y2="180" stroke="#E3D6F5" stroke-width="0.7" opacity="0.72"/>
+    <line x1="414" y1="180" x2="478" y2="180" stroke="#E3D6F5" stroke-width="0.7" opacity="0.72"/>
+    <circle cx="24" cy="336" r="1.6" fill="#C7B1E6" opacity="0.58"/>
+    <circle cx="496" cy="24" r="1.6" fill="#C7B1E6" opacity="0.58"/>
+  </g>
+
+  <!-- Layer 2: Feathered Translucent Organza Drapery Echo -->
+  <path d="M 18 228 C 102 186, 174 124, 258 96 C 342 68, 418 106, 504 198 C 430 144, 344 132, 266 158 C 188 184, 114 234, 18 258 Z" fill="url(#founder-veil-grad)"/>
+
+  <!-- Layer 3: Pressed Botanical Lavender Stems Behind Ribbon -->
+  <g id="founder-botanical-left" opacity="0.78">
+    <path d="M 104 342 C 110 282, 122 214, 152 146 C 162 124, 170 104, 178 86" fill="none" stroke="url(#founder-stem-grad)" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M 118 266 C 98 248, 86 226, 82 204 C 96 220, 108 240, 120 260 Z" fill="url(#founder-leaf-grad)"/>
+    <path d="M 126 238 C 146 220, 162 198, 170 176 C 154 194, 138 214, 124 234 Z" fill="url(#founder-leaf-grad)"/>
+    <path d="M 138 198 C 124 180, 114 162, 110 144 C 122 158, 132 174, 140 192 Z" fill="url(#founder-leaf-grad)" opacity="0.82"/>
+    <g>
+      <ellipse cx="144" cy="156" rx="3.4" ry="6.8" transform="rotate(-14 144 156)" fill="url(#founder-bud-a)" opacity="0.82"/>
+      <ellipse cx="158" cy="162" rx="3.2" ry="6.4" transform="rotate(38 158 162)" fill="url(#founder-bud-b)" opacity="0.82"/>
+      <ellipse cx="152" cy="144" rx="3.2" ry="6.4" transform="rotate(24 152 144)" fill="#C7B1E6" opacity="0.86"/>
+      <ellipse cx="150" cy="134" rx="3.2" ry="6.2" transform="rotate(-10 150 134)" fill="url(#founder-bud-a)" opacity="0.84"/>
+      <ellipse cx="164" cy="138" rx="3.0" ry="6.0" transform="rotate(36 164 138)" fill="url(#founder-bud-b)" opacity="0.80"/>
+      <ellipse cx="159" cy="122" rx="2.9" ry="5.8" transform="rotate(22 159 122)" fill="#E3D6F5" opacity="0.88"/>
+      <ellipse cx="158" cy="112" rx="2.8" ry="5.6" transform="rotate(-6 158 112)" fill="url(#founder-bud-a)" opacity="0.82"/>
+      <ellipse cx="171" cy="114" rx="2.6" ry="5.2" transform="rotate(34 171 114)" fill="#C7B1E6" opacity="0.82"/>
+      <ellipse cx="166" cy="100" rx="2.4" ry="5.0" transform="rotate(18 166 100)" fill="#E3D6F5" opacity="0.86"/>
+      <ellipse cx="174" cy="94" rx="2.0" ry="4.6" transform="rotate(28 174 94)" fill="#C7B1E6" opacity="0.82"/>
+      <ellipse cx="178" cy="84" rx="1.8" ry="4.4" transform="rotate(22 178 84)" fill="#E3D6F5" opacity="0.84"/>
+    </g>
+  </g>
+
+  <g id="founder-botanical-right" opacity="0.62">
+    <path d="M 380 342 C 392 294, 412 246, 434 202 C 440 188, 444 176, 448 166" fill="none" stroke="url(#founder-stem-grad)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 396 286 C 416 270, 430 250, 438 228 C 424 246, 410 264, 394 282 Z" fill="url(#founder-leaf-grad)"/>
+    <path d="M 408 258 C 392 242, 380 222, 376 202 C 388 218, 400 236, 410 254 Z" fill="url(#founder-leaf-grad)"/>
+    <g>
+      <ellipse cx="424" cy="212" rx="3.0" ry="6.0" transform="rotate(-12 424 212)" fill="url(#founder-bud-b)" opacity="0.86"/>
+      <ellipse cx="436" cy="216" rx="2.9" ry="5.8" transform="rotate(38 436 216)" fill="#C7B1E6" opacity="0.82"/>
+      <ellipse cx="430" cy="198" rx="2.8" ry="5.6" transform="rotate(22 430 198)" fill="url(#founder-bud-a)" opacity="0.72"/>
+      <ellipse cx="442" cy="198" rx="2.6" ry="5.2" transform="rotate(36 442 198)" fill="#E3D6F5" opacity="0.86"/>
+      <ellipse cx="436" cy="184" rx="2.4" ry="5.0" transform="rotate(14 436 184)" fill="#C7B1E6" opacity="0.84"/>
+      <ellipse cx="446" cy="180" rx="2.2" ry="4.6" transform="rotate(34 446 180)" fill="#E3D6F5" opacity="0.84"/>
+      <ellipse cx="442" cy="168" rx="1.9" ry="4.2" transform="rotate(24 442 168)" fill="#C7B1E6" opacity="0.80"/>
+    </g>
+  </g>
+
+  <!-- Soft shadow beneath silk ribbon -->
+  <ellipse cx="264" cy="308" rx="164" ry="26" fill="url(#founder-ribbon-drop)"/>
+
+  <!-- Layer 4: Seamless Flowing Silk Lupus Awareness Ribbon -->
+  <g id="founder-silk-ribbon">
+    <!-- Subtle billowing secondary organza folds drifting off the tails -->
+    <path d="M 304 230 C 354 268, 418 282, 492 252 C 454 282, 404 294, 344 276 C 322 268, 308 250, 304 230 Z" fill="url(#founder-tail-fade-r)"/>
+    <path d="M 36 292 C 92 316, 158 310, 218 260 C 180 298, 128 326, 68 318 C 52 314, 42 304, 36 292 Z" fill="url(#founder-tail-fade-l)"/>
+
+    <!-- UNDER STRAND: Seamless single piece from crown peak around left cheek down-right to flowing silk tail -->
+    <path d="M 262 45 C 216 45, 182 82, 188 134 C 194 176, 224 214, 266 248 C 318 288, 382 314, 460 288 C 468 284, 474 272, 466 262 C 414 276, 356 262, 298 218 C 254 184, 226 146, 226 116 C 226 90, 238 77, 262 77 Z" fill="url(#founder-strand-under)"/>
+
+    <!-- Internal shading & clipped crossing occlusion shadow (100% clean inside ribbon edges) -->
+    <g clip-path="url(#founder-clip-under)">
+      <!-- Soft inner crown ambient sheen -->
+      <ellipse cx="256" cy="54" rx="46" ry="18" fill="url(#founder-crown-glow)" opacity="0.65"/>
+      <!-- Whisper matte-satin contour lines continuing seamlessly over crown -->
+      <path d="M 258 51 C 224 51, 202 80, 206 108 C 202 152, 234 202, 286 242 C 340 282, 400 294, 464 278" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linecap="round" opacity="0.28"/>
+      <path d="M 192 138 C 204 182, 246 226, 304 268 C 358 302, 412 306, 460 286" fill="none" stroke="#44206B" stroke-width="1.2" stroke-linecap="round" opacity="0.22"/>
+      <!-- Soft feathered shadow cast by Over Strand onto Under Strand right at the crossing -->
+      <ellipse cx="266" cy="218" rx="46" ry="30" transform="rotate(-44 266 218)" fill="url(#founder-cross-shadow)"/>
+    </g>
+
+    <!-- OVER STRAND: Seamless single piece from flowing left silk tail across crossing up right cheek to exact crown peak -->
+    <path d="M 60 272 C 98 284, 146 280, 194 246 C 238 214, 270 180, 286 146 C 300 116, 292 77, 258 77 L 258 45 C 300 45, 336 82, 326 132 C 318 168, 298 194, 284 208 C 238 262, 162 326, 70 308 C 56 304, 52 284, 60 272 Z" fill="url(#founder-strand-over)"/>
+
+    <!-- Internal matte-satin shading & delicate edge highlights clipped cleanly inside Over Strand -->
+    <g clip-path="url(#founder-clip-over)">
+      <!-- Matching soft crown satin sheen so left & right arches blend imperceptibly -->
+      <ellipse cx="256" cy="54" rx="46" ry="18" fill="url(#founder-crown-glow)" opacity="0.65"/>
+      <!-- Soft silk volume highlight running along upper rim -->
+      <path d="M 64 274 C 102 286, 148 282, 194 248 C 238 216, 272 182, 288 148 C 302 116, 294 82, 260 77" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity="0.54"/>
+      <!-- Delicate secondary silk sheen following drapery center -->
+      <path d="M 66 290 C 122 302, 182 276, 238 228 C 280 190, 308 152, 314 114 C 318 82, 298 56, 258 51" fill="none" stroke="url(#founder-satin-band-l)" stroke-width="2.2" stroke-linecap="round" opacity="0.46"/>
+      <!-- Subtle soft outer edge shadow -->
+      <path d="M 72 306 C 160 324, 236 260, 282 206 C 318 162, 332 124, 322 86" fill="none" stroke="#44206B" stroke-width="1.1" stroke-linecap="round" opacity="0.26"/>
+    </g>
+
+    <!-- Subtle hairline shimmer across top crown curve (unifies left and right highlight continuously) -->
+    <path d="M 218 68 C 232 54, 246 51, 258 51 C 278 51, 294 60, 306 76" fill="none" stroke="#FFFFFF" stroke-width="0.85" stroke-linecap="round" opacity="0.26"/>
+    <!-- Crisp subtle edge silk hairlines on outer contour -->
+    <path d="M 60 272 C 98 284, 146 280, 194 246 C 238 214, 270 180, 286 146 C 300 116, 292 77, 258 77" fill="none" stroke="#FFFFFF" stroke-width="0.7" opacity="0.60"/>
+    <path d="M 466 262 C 414 276, 356 262, 298 218" fill="none" stroke="#FFFFFF" stroke-width="0.65" opacity="0.48"/>
+  </g>
+
+  <!-- Layer 5: Subtle Fine-Line Butterfly Perched Lightly on Upper-Right Ribbon Curve -->
+  <g id="founder-butterfly-perch" transform="translate(316 84) rotate(28)">
+    <!-- Soft outer upper wing -->
+    <path d="M 0 0 C 8 -18, 28 -38, 44 -34 C 52 -32, 52 -20, 44 -8 C 36 4, 20 8, 2 2 Z" fill="url(#founder-bf-fill)"/>
+    <path d="M 0 0 C 8 -18, 28 -38, 44 -34 C 52 -32, 52 -20, 44 -8 C 36 4, 20 8, 2 2 Z" fill="none" stroke="#2D1647" stroke-width="1.15" stroke-linejoin="round"/>
+    <!-- Delicate companion forewing echo behind for soft 3D lift -->
+    <path d="M 1 -1 C 6 -22, 20 -40, 32 -39 C 38 -38, 40 -30, 36 -20" fill="none" stroke="#44206B" stroke-width="0.85" stroke-linecap="round" opacity="0.54"/>
+    <!-- Lower hindwing -->
+    <path d="M 1 2 C 16 4, 30 8, 34 18 C 36 26, 28 34, 18 32 C 10 30, 4 18, 1 2 Z" fill="url(#founder-bf-fill)" opacity="0.88"/>
+    <path d="M 1 2 C 16 4, 30 8, 34 18 C 36 26, 28 34, 18 32 C 10 30, 4 18, 1 2 Z" fill="none" stroke="#44206B" stroke-width="1.05" stroke-linejoin="round"/>
+    <!-- Faint venation strokes -->
+    <g fill="none" stroke="#44206B" stroke-width="0.65" opacity="0.38" stroke-linecap="round">
+      <path d="M 4 -2 C 18 -14, 30 -24, 42 -28"/>
+      <path d="M 6 -1 C 20 -8, 34 -12, 44 -12"/>
+      <path d="M 4 4 C 14 10, 24 18, 30 22"/>
+    </g>
+    <!-- Whisper highlight specks -->
+    <circle cx="38" cy="-24" r="1.2" fill="#FFFFFF" opacity="0.72"/>
+    <circle cx="42" cy="-14" r="1.0" fill="#FFFFFF" opacity="0.62"/>
+    <circle cx="26" cy="24" r="1.0" fill="#FFFFFF" opacity="0.64"/>
+    <!-- Slender body & poised curled antennae -->
+    <ellipse cx="0" cy="4" rx="2.0" ry="9.5" transform="rotate(-8 0 4)" fill="#2D1647"/>
+    <circle cx="-1.4" cy="-6" r="2.0" fill="#2D1647"/>
+    <path d="M -2 -8 C -4 -18, 0 -26, 6 -28" fill="none" stroke="#2D1647" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M -0.5 -7.5 C 2 -16, 8 -22, 14 -24" fill="none" stroke="#44206B" stroke-width="0.8" stroke-linecap="round" opacity="0.72"/>
+    <circle cx="6.5" cy="-28" r="1.0" fill="#2D1647"/>
+  </g>
+
+  <!-- Layer 6: Quiet Foreground Pressed Leaf Accent & Floating Specks -->
+  <g opacity="0.54">
+    <path d="M 122 332 C 142 316, 166 298, 190 276" fill="none" stroke="url(#founder-stem-grad)" stroke-width="1.05" stroke-linecap="round"/>
+    <ellipse cx="182" cy="284" rx="2.2" ry="4.6" transform="rotate(42 182 284)" fill="#C7B1E6"/>
+    <ellipse cx="190" cy="276" rx="1.8" ry="4.2" transform="rotate(46 190 276)" fill="#E3D6F5"/>
+  </g>
+
+  <g id="founder-specks">
+    <circle cx="388" cy="76" r="4.2" fill="#E3D6F5" opacity="0.64"/>
+    <circle cx="406" cy="96" r="2.0" fill="#A480CF" opacity="0.46"/>
+    <circle cx="372" cy="54" r="1.8" fill="#C7B1E6" opacity="0.62"/>
+    <circle cx="114" cy="96" r="3.4" fill="#E3D6F5" opacity="0.66"/>
+    <circle cx="96" cy="122" r="1.8" fill="#C7B1E6" opacity="0.58"/>
+    <circle cx="448" cy="134" r="2.6" fill="#E3D6F5" opacity="0.62"/>
+    <circle cx="292" cy="306" r="2.8" fill="#E3D6F5" opacity="0.56"/>
+    <circle cx="152" cy="288" r="1.6" fill="#FFFFFF" opacity="0.72"/>
+    <ellipse cx="398" cy="116" rx="1.3" ry="3.0" transform="rotate(28 398 116)" fill="#C7B1E6" opacity="0.52"/>
+    <ellipse cx="128" cy="118" rx="1.2" ry="2.8" transform="rotate(-24 128 118)" fill="#A480CF" opacity="0.38"/>
+  </g>
+</svg>

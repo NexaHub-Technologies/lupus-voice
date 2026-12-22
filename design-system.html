@@ -1,0 +1,1542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System | The Lupus Voice</title>
+    <meta
+      name="description"
+      content="Brand foundations, color palette, typography, components, and accessibility guidelines for The Lupus Voice."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <style>
+      @layer sections {
+        /* Header */
+        .ds-header {
+          position: sticky;
+          inset-block-start: 0;
+          z-index: var(--z-header);
+          background-color: rgb(250 247 254 / 0.92);
+          backdrop-filter: blur(12px);
+          border-block-end: 1px solid var(--color-border-subtle);
+        }
+
+        .ds-header__inner {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: var(--space-4);
+          padding-block: var(--space-3);
+        }
+
+        .ds-brand {
+          display: inline-flex;
+          align-items: center;
+          gap: var(--space-3);
+          color: var(--color-plum-950);
+          text-decoration: none;
+          font-family: var(--font-display);
+          font-size: 1.125rem;
+          font-weight: var(--weight-medium);
+          letter-spacing: -0.015em;
+        }
+
+        .ds-brand:any-link {
+          color: var(--color-plum-950);
+          text-decoration: none;
+        }
+
+        .ds-brand__mark {
+          inline-size: 2.25rem;
+          block-size: 2rem;
+          color: var(--color-plum-700);
+          flex-shrink: 0;
+        }
+
+        .ds-nav {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: var(--space-2) var(--space-4);
+        }
+
+        .ds-nav__links {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: var(--space-1) var(--space-4);
+          font-size: var(--text-sm);
+          font-weight: var(--weight-medium);
+        }
+
+        .ds-nav__links a:any-link {
+          color: var(--color-ink-secondary);
+          text-decoration: none;
+          padding-block: var(--space-2);
+        }
+
+        .ds-nav__links a:any-link:hover {
+          color: var(--color-plum-900);
+          text-decoration: underline;
+        }
+
+        /* Hero / Brand Essence */
+        .ds-hero {
+          padding-block: clamp(3.5rem, 7vw, 5.5rem);
+          border-block-end: 1px solid var(--color-border-subtle);
+          background-color: var(--color-lavender-50);
+        }
+
+        .ds-hero__grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+          gap: var(--space-10);
+          align-items: center;
+        }
+
+        .ds-hero__content {
+          display: grid;
+          gap: var(--space-5);
+          justify-items: start;
+        }
+
+        .ds-hero__emblem-card {
+          display: grid;
+          place-items: center;
+          gap: var(--space-4);
+          padding: clamp(2rem, 4vw, 3rem);
+          background-color: var(--color-white);
+          border: 1px solid var(--color-border-subtle);
+          border-radius: var(--radius-xl);
+          box-shadow: var(--shadow-md);
+          text-align: center;
+        }
+
+        .ds-emblem {
+          inline-size: min(100%, 14rem);
+          block-size: auto;
+          color: var(--color-plum-700);
+        }
+
+        .ds-emblem-caption {
+          font-size: var(--text-sm);
+          color: var(--color-ink-secondary);
+          max-inline-size: 28ch;
+        }
+
+        .ds-pillars {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+          gap: var(--space-5);
+          margin-block-start: var(--space-10);
+        }
+
+        .ds-pillar {
+          display: grid;
+          gap: var(--space-2);
+          padding: var(--space-5);
+          background-color: var(--color-white);
+          border: 1px solid var(--color-border-subtle);
+          border-radius: var(--radius-md);
+        }
+
+        .ds-pillar h3 {
+          font-size: 1.0625rem;
+          color: var(--color-plum-900);
+        }
+
+        .ds-pillar p {
+          font-size: var(--text-sm);
+          line-height: 1.6;
+          color: var(--color-ink-secondary);
+        }
+
+        /* Palette */
+        .ds-palette-group + .ds-palette-group {
+          margin-block-start: var(--space-10);
+        }
+
+        .ds-group-title {
+          font-family: var(--font-sans);
+          font-size: var(--text-sm);
+          font-weight: var(--weight-semibold);
+          letter-spacing: var(--tracking-eyebrow);
+          text-transform: uppercase;
+          color: var(--color-plum-800);
+          margin-block-end: var(--space-4);
+        }
+
+        .ds-swatch-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+          gap: var(--space-4);
+        }
+
+        .ds-swatch {
+          display: flex;
+          flex-direction: column;
+          background-color: var(--color-white);
+          border: 1px solid var(--color-border-subtle);
+          border-radius: var(--radius-md);
+          overflow: hidden;
+          box-shadow: var(--shadow-xs);
+        }
+
+        .ds-swatch__chip {
+          min-block-size: 5.5rem;
+          display: flex;
+          align-items: flex-end;
+          justify-content: space-between;
+          padding: var(--space-3) var(--space-4);
+          font-family: var(--font-display);
+          font-size: 1.35rem;
+          font-weight: var(--weight-medium);
+          border-block-end: 1px solid var(--color-border-subtle);
+        }
+
+        .ds-swatch__chip--border-demo {
+          position: relative;
+        }
+
+        .ds-swatch__chip--border-demo::after {
+          content: "";
+          position: absolute;
+          inset: var(--space-3);
+          border-radius: var(--radius-sm);
+          border: 2px solid var(--swatch-ring, currentColor);
+        }
+
+        .ds-swatch__meta {
+          display: grid;
+          gap: var(--space-1);
+          padding: var(--space-4);
+          font-size: var(--text-xs);
+          line-height: 1.45;
+        }
+
+        .ds-swatch__token {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 0.78rem;
+          font-weight: var(--weight-semibold);
+          color: var(--color-plum-950);
+          overflow-wrap: anywhere;
+        }
+
+        .ds-swatch__hex {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          color: var(--color-ink-subtle);
+        }
+
+        .ds-swatch__role {
+          color: var(--color-ink-secondary);
+          margin-block-start: var(--space-1);
+        }
+
+        .ds-swatch__contrast {
+          display: inline-flex;
+          align-items: center;
+          width: fit-content;
+          margin-block-start: var(--space-2);
+          padding: 0.15rem 0.5rem;
+          border-radius: var(--radius-pill);
+          background-color: var(--color-lavender-100);
+          color: var(--color-plum-800);
+          font-weight: var(--weight-semibold);
+        }
+
+        /* Typography Specimen */
+        .ds-type-list {
+          display: grid;
+          gap: var(--space-1);
+        }
+
+        .ds-type-row {
+          display: grid;
+          grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+          gap: var(--space-4) var(--space-8);
+          align-items: baseline;
+          padding-block: var(--space-6);
+          border-block-end: 1px solid var(--color-border-subtle);
+        }
+
+        .ds-type-row:first-child {
+          border-block-start: 1px solid var(--color-border-subtle);
+        }
+
+        @media (max-width: 48rem) {
+          .ds-type-row {
+            grid-template-columns: 1fr;
+            gap: var(--space-2);
+          }
+        }
+
+        .ds-type-meta {
+          display: grid;
+          gap: var(--space-1);
+          font-size: var(--text-xs);
+          color: var(--color-ink-subtle);
+        }
+
+        .ds-type-meta strong {
+          font-size: var(--text-sm);
+          color: var(--color-plum-900);
+        }
+
+        .ds-type-meta code {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 0.78rem;
+          color: var(--color-plum-700);
+        }
+
+        .ds-sample-display {
+          font-family: var(--font-display);
+          font-size: var(--text-display);
+          line-height: var(--leading-display);
+          letter-spacing: var(--tracking-display);
+          font-weight: var(--weight-medium);
+          color: var(--color-plum-950);
+          text-wrap: balance;
+        }
+
+        .ds-sample-h2 {
+          font-family: var(--font-display);
+          font-size: var(--text-h2);
+          line-height: var(--leading-h2);
+          letter-spacing: var(--tracking-h2);
+          font-weight: var(--weight-medium);
+          color: var(--color-plum-950);
+          text-wrap: balance;
+        }
+
+        .ds-sample-h3 {
+          font-family: var(--font-display);
+          font-size: var(--text-h3);
+          line-height: var(--leading-h3);
+          letter-spacing: var(--tracking-h3);
+          font-weight: var(--weight-medium);
+          color: var(--color-plum-950);
+        }
+
+        .ds-sample-lead {
+          font-size: var(--text-lead);
+          line-height: var(--leading-lead);
+          color: var(--color-ink-secondary);
+          max-inline-size: 62ch;
+        }
+
+        .ds-sample-body {
+          font-size: var(--text-body);
+          line-height: var(--leading-body);
+          color: var(--color-plum-950);
+          max-inline-size: 64ch;
+        }
+
+        .ds-sample-subtle {
+          font-size: var(--text-sm);
+          line-height: 1.6;
+          color: var(--color-ink-subtle);
+          max-inline-size: 60ch;
+        }
+
+        /* Buttons & Eyebrows */
+        .ds-showcase-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+          gap: var(--space-6);
+        }
+
+        .ds-stack {
+          display: grid;
+          gap: var(--space-5);
+          align-content: start;
+        }
+
+        .ds-row {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: var(--space-3);
+        }
+
+        .ds-dark-panel {
+          padding: clamp(1.75rem, 3.5vw, 2.5rem);
+          border-radius: var(--radius-xl);
+          display: grid;
+          gap: var(--space-5);
+          border: 1px solid rgb(164 128 207 / 0.36);
+          box-shadow: var(--shadow-md);
+        }
+
+        .ds-dark-panel p {
+          color: var(--color-lavender-200);
+          font-size: var(--text-sm);
+          max-inline-size: 52ch;
+        }
+
+        /* Cards Showcase */
+        .ds-card-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+          gap: var(--space-6);
+        }
+
+        .ds-card-sample {
+          display: grid;
+          gap: var(--space-3);
+          align-content: start;
+        }
+
+        .ds-card-sample p {
+          font-size: var(--text-sm);
+          line-height: 1.65;
+          color: var(--color-ink-secondary);
+        }
+
+        .ds-card-sample.card--dark p {
+          color: var(--color-lavender-200);
+        }
+
+        .ds-card-tag {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 0.78rem;
+          color: var(--color-plum-700);
+          font-weight: var(--weight-semibold);
+        }
+
+        .card--dark .ds-card-tag {
+          color: var(--color-lavender-300);
+        }
+
+        /* Form Preview */
+        .ds-form-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+          gap: var(--space-8);
+          align-items: start;
+        }
+
+        .ds-form {
+          display: grid;
+          gap: var(--space-5);
+        }
+
+        .ds-field {
+          display: grid;
+          gap: var(--space-2);
+        }
+
+        .ds-label {
+          font-size: var(--text-sm);
+          font-weight: var(--weight-semibold);
+          color: var(--color-plum-950);
+        }
+
+        .ds-hint {
+          font-size: var(--text-xs);
+          color: var(--color-ink-subtle);
+          line-height: 1.45;
+        }
+
+        .ds-input,
+        .ds-textarea {
+          inline-size: 100%;
+          min-block-size: 48px;
+          padding-block: 0.7rem;
+          padding-inline: 0.95rem;
+          font-size: max(1rem, 1em);
+          color: var(--color-plum-950);
+          background-color: var(--color-white);
+          border: 1.5px solid var(--color-border-control);
+          border-radius: var(--radius-sm);
+          transition:
+            border-color var(--duration-fast) var(--ease-gentle),
+            box-shadow var(--duration-fast) var(--ease-gentle);
+        }
+
+        @media (pointer: coarse) {
+          .ds-input {
+            min-block-size: 52px;
+          }
+        }
+
+        .ds-textarea {
+          min-block-size: 7.5rem;
+          resize: vertical;
+        }
+
+        .ds-input::placeholder,
+        .ds-textarea::placeholder {
+          color: var(--color-ink-subtle);
+          opacity: 0.9;
+        }
+
+        .ds-input:hover,
+        .ds-textarea:hover {
+          border-color: var(--color-plum-700);
+        }
+
+        .ds-input--invalid {
+          border-color: var(--color-error);
+          background-color: var(--color-error-bg);
+        }
+
+        .ds-checkbox-label {
+          display: inline-flex;
+          align-items: flex-start;
+          gap: var(--space-3);
+          font-size: var(--text-sm);
+          color: var(--color-plum-950);
+          cursor: pointer;
+          line-height: 1.5;
+        }
+
+        .ds-checkbox {
+          inline-size: 1.25rem;
+          block-size: 1.25rem;
+          margin-block-start: 0.12rem;
+          flex-shrink: 0;
+          accent-color: var(--color-plum-700);
+        }
+
+        .ds-alert {
+          display: flex;
+          align-items: flex-start;
+          gap: var(--space-2);
+          padding: var(--space-3) var(--space-4);
+          border-radius: var(--radius-sm);
+          border: 1.5px solid transparent;
+          font-size: var(--text-sm);
+          line-height: 1.5;
+        }
+
+        .ds-alert svg {
+          inline-size: 1.15rem;
+          block-size: 1.15rem;
+          flex-shrink: 0;
+          margin-block-start: 0.125rem;
+        }
+
+        .ds-alert--error {
+          background-color: var(--color-error-bg);
+          border-color: var(--color-error);
+          color: var(--color-error);
+        }
+
+        .ds-alert--success {
+          background-color: var(--color-success-bg);
+          border-color: var(--color-success);
+          color: var(--color-success);
+        }
+
+        .ds-inline-error {
+          display: flex;
+          align-items: flex-start;
+          gap: var(--space-2);
+          font-size: var(--text-xs);
+          font-weight: var(--weight-medium);
+          color: var(--color-error);
+          line-height: 1.45;
+        }
+
+        .ds-inline-error svg {
+          inline-size: 1rem;
+          block-size: 1rem;
+          flex-shrink: 0;
+          margin-block-start: 0.08rem;
+        }
+
+        /* Progressive fallback when accent-color is unsupported */
+        @supports not (accent-color: #5B2C8E) {
+          .ds-checkbox {
+            position: absolute;
+            clip-path: inset(50%);
+            overflow: hidden;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            padding: 0;
+            border: 0;
+            white-space: nowrap;
+          }
+
+          .ds-checkbox-label {
+            position: relative;
+            padding-inline-start: 2rem;
+          }
+
+          .ds-checkbox + span::before {
+            content: "";
+            position: absolute;
+            inset-inline-start: 0;
+            inset-block-start: 0.12rem;
+            inline-size: 1.25rem;
+            block-size: 1.25rem;
+            border: 2px solid var(--color-border-control);
+            border-radius: 4px;
+            background-color: var(--color-white);
+          }
+
+          .ds-checkbox:checked + span::before {
+            background-color: var(--color-plum-700);
+            border-color: var(--color-plum-700);
+          }
+
+          .ds-checkbox:checked + span::after {
+            content: "✓";
+            position: absolute;
+            inset-inline-start: 0.25rem;
+            inset-block-start: 0.02rem;
+            color: var(--color-white);
+            font-weight: var(--weight-bold);
+            font-size: 0.85rem;
+          }
+
+          .ds-checkbox:focus-visible + span::before {
+            outline: 3px solid var(--color-focus-ring);
+            outline-offset: 2px;
+          }
+        }
+
+        /* Tokens Quick Strip (Spacing / Radii / Shadows) */
+        .ds-scale-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+          gap: var(--space-6);
+        }
+
+        .ds-spacing-list {
+          display: grid;
+          gap: var(--space-3);
+        }
+
+        .ds-spacing-row {
+          display: grid;
+          grid-template-columns: 5.5rem 1fr;
+          align-items: center;
+          gap: var(--space-3);
+          font-size: var(--text-xs);
+          color: var(--color-ink-secondary);
+        }
+
+        .ds-spacing-row code {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          color: var(--color-plum-900);
+        }
+
+        .ds-spacing-bar {
+          block-size: 0.65rem;
+          border-radius: var(--radius-pill);
+          background-color: var(--color-plum-600);
+        }
+
+        .ds-radii-row {
+          display: flex;
+          flex-wrap: wrap;
+          gap: var(--space-4);
+        }
+
+        .ds-radius-chip {
+          display: grid;
+          place-items: center;
+          inline-size: 5.25rem;
+          block-size: 3.75rem;
+          background-color: var(--color-lavender-100);
+          border: 1.5px solid var(--color-plum-600);
+          font-size: var(--text-xs);
+          font-weight: var(--weight-semibold);
+          color: var(--color-plum-900);
+        }
+
+        .ds-shadow-stack {
+          display: grid;
+          gap: var(--space-4);
+        }
+
+        .ds-shadow-box {
+          padding: var(--space-3) var(--space-4);
+          border-radius: var(--radius-md);
+          background-color: var(--color-white);
+          border: 1px solid var(--color-border-subtle);
+          font-size: var(--text-xs);
+          color: var(--color-ink-secondary);
+        }
+
+        .ds-shadow-box strong {
+          color: var(--color-plum-900);
+        }
+
+        /* Accessibility Notes Grid */
+        .ds-notes-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+          gap: var(--space-5);
+        }
+
+        .ds-note {
+          display: grid;
+          gap: var(--space-2);
+          align-content: start;
+        }
+
+        .ds-note p {
+          font-size: var(--text-sm);
+          line-height: 1.65;
+          color: var(--color-ink-secondary);
+        }
+
+        .ds-note code {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 0.82em;
+          color: var(--color-plum-800);
+          background-color: var(--color-lavender-100);
+          padding: 0.1em 0.35em;
+          border-radius: 4px;
+        }
+
+        /* Footer */
+        .ds-footer {
+          padding-block: var(--space-12);
+        }
+
+        .ds-footer__inner {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: var(--space-6);
+        }
+
+        .ds-footer p {
+          font-size: var(--text-sm);
+          color: var(--color-lavender-200);
+          max-inline-size: 56ch;
+        }
+
+        @media (forced-colors: active) {
+          .ds-header {
+            background-color: Canvas;
+            border-block-end-color: CanvasText;
+          }
+
+          .ds-swatch,
+          .ds-hero__emblem-card,
+          .ds-pillar,
+          .ds-dark-panel,
+          .ds-shadow-box,
+          .ds-alert {
+            border-color: CanvasText;
+          }
+
+          .ds-spacing-bar {
+            background-color: CanvasText;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="ds-header">
+      <div class="container ds-header__inner">
+        <a href="./index.html" class="ds-brand">
+          <svg
+            class="ds-brand__mark"
+            viewBox="0 0 40 36"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M20 17C16 10 8 4.5 4.5 8.5C2 11.5 5 18 11 19.5C15 20.5 18 18.5 20 17C22 18.5 25 20.5 29 19.5C35 18 38 11.5 35.5 8.5C32 4.5 24 10 20 17Z"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M20 17C14 21 12.5 26 16.5 28C19 29 22 24.5 24 29.5"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+            />
+            <path
+              d="M20 17C26 21 27.5 26 23.5 28C21 29 18 24.5 16 29.5"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span>The Lupus Voice</span>
+        </a>
+
+        <nav class="ds-nav" aria-label="Design system sections">
+          <ul class="ds-nav__links">
+            <li><a href="#colors">Colors</a></li>
+            <li><a href="#typography">Typography</a></li>
+            <li><a href="#components">Components</a></li>
+            <li><a href="#forms">Forms</a></li>
+            <li><a href="#accessibility">Accessibility</a></li>
+          </ul>
+          <a href="./index.html" class="btn btn--secondary">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M15 6l-6 6 6 6"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Back to Landing Page
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Brand Essence -->
+      <section class="ds-hero" aria-labelledby="ds-title">
+        <div class="container">
+          <div class="ds-hero__grid">
+            <div class="ds-hero__content">
+              <span class="eyebrow eyebrow--dot">Design System · Living Reference</span>
+              <h1 id="ds-title">Calm clarity for an invisible story.</h1>
+              <p class="section-lead">
+                The visual language of <strong>The Lupus Voice</strong> — founded by Enekole
+                (diagnosed with lupus in 2024) — pairs the dignity of the purple lupus awareness
+                ribbon with glare-softening whisper lavender and editorial serif typography.
+              </p>
+              <div class="ds-row">
+                <a href="#colors" class="btn btn--primary">Explore Palette</a>
+                <a href="#components" class="btn btn--ghost">View Components</a>
+              </div>
+            </div>
+
+            <figure class="ds-hero__emblem-card">
+              <svg
+                class="ds-emblem"
+                viewBox="0 0 180 132"
+                fill="none"
+                role="img"
+                aria-labelledby="emblem-title emblem-desc"
+              >
+                <title id="emblem-title">The Lupus Voice Butterfly-Ribbon Emblem</title>
+                <desc id="emblem-desc">
+                  Delicate continuous-line illustration combining butterfly wings with lower curves
+                  forming a lupus awareness ribbon loop.
+                </desc>
+                <!-- Antennae -->
+                <path
+                  d="M90 48C86 35 79 25 71 21"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M90 48C94 35 101 25 109 21"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <circle cx="70" cy="20.5" r="2" fill="currentColor" />
+                <circle cx="110" cy="20.5" r="2" fill="currentColor" />
+                <!-- Upper wings (continuous sweep through thorax) -->
+                <path
+                  d="M90 62C74 34 40 16 24 31C11 43 24 69 49 71C68 72.5 81 66.5 90 62C99 66.5 112 72.5 131 71C156 69 169 43 156 31C140 16 106 34 90 62Z"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <!-- Subtle inner upper-wing veins -->
+                <path
+                  d="M84 58C68 42 46 33 34 40"
+                  stroke="currentColor"
+                  stroke-opacity="0.4"
+                  stroke-width="1.15"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M96 58C112 42 134 33 146 40"
+                  stroke="currentColor"
+                  stroke-opacity="0.4"
+                  stroke-width="1.15"
+                  stroke-linecap="round"
+                />
+                <!-- Lower wings sweeping into awareness-ribbon loop -->
+                <path
+                  d="M90 62C72 72 52 80 56 96C60 111 76 108 90 88L108 119"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M90 62C108 72 128 80 124 96C120 111 104 108 90 88L72 119"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <!-- Delicate body spine -->
+                <path
+                  d="M90 46V80"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <figcaption class="ds-emblem-caption">
+                Continuous-line butterfly &amp; awareness ribbon motif — symbolizing resilience,
+                the malar rash, and solidarity.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="ds-pillars">
+            <div class="ds-pillar">
+              <h3>Purple Ribbon Dignity</h3>
+              <p>Deep plum tones honor global lupus awareness — strength, courage, and quiet solidarity.</p>
+            </div>
+            <div class="ds-pillar">
+              <h3>Empathy &amp; Low Glare</h3>
+              <p>Whisper-lavender surfaces soften screen contrast for people living with fatigue and photosensitivity.</p>
+            </div>
+            <div class="ds-pillar">
+              <h3>May 10 · Awareness</h3>
+              <p>World Lupus Day (May 10) anchors May Lupus Awareness Month with honest, calm storytelling.</p>
+            </div>
+            <div class="ds-pillar">
+              <h3>Authentic Imagery</h3>
+              <p>No fabricated AI portrait of Enekole; editorial botanicals and line art carry emotional warmth.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Color Palette -->
+      <section id="colors" class="section section--white" aria-labelledby="colors-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Color Tokens</span>
+            <h2 id="colors-heading" class="section-title">Palette &amp; Verified Contrast</h2>
+            <p class="section-lead">
+              Every text-bearing pair exceeds WCAG 2.1 AA (4.5:1), most reach AAA (7:1+), and
+              control borders exceed WCAG 1.4.11 (3:1).
+            </p>
+          </div>
+
+          <!-- Deep Purple -->
+          <div class="ds-palette-group">
+            <h3 class="ds-group-title">Deep Purple — Primary Brand</h3>
+            <div class="ds-swatch-grid">
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-plum-950); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-plum-950</span>
+                  <span class="ds-swatch__hex">#1E102F</span>
+                  <p class="ds-swatch__role">Primary ink on light surfaces</p>
+                  <span class="ds-swatch__contrast">17.94:1 on #FFF · 16.92:1 on #FAF7FE</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-plum-900); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-plum-900</span>
+                  <span class="ds-swatch__hex">#2D1647</span>
+                  <p class="ds-swatch__role">Footer &amp; vision dark card surface</p>
+                  <span class="ds-swatch__contrast">15.94:1 with #FFF (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-plum-800); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-plum-800</span>
+                  <span class="ds-swatch__hex">#44206B</span>
+                  <p class="ds-swatch__role">Primary CTA fill &amp; strong brand accent</p>
+                  <span class="ds-swatch__contrast">12.61:1 with #FFF (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-plum-700); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-plum-700</span>
+                  <span class="ds-swatch__hex">#5B2C8E</span>
+                  <p class="ds-swatch__role">CTA hover, accent-color, active borders</p>
+                  <span class="ds-swatch__contrast">9.56:1 with #FFF (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-plum-600); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-plum-600</span>
+                  <span class="ds-swatch__hex">#7442AB</span>
+                  <p class="ds-swatch__role">Active tab indicator &amp; subtle accent</p>
+                  <span class="ds-swatch__contrast">6.75:1 on #FFF (AA+)</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Lavender -->
+          <div class="ds-palette-group">
+            <h3 class="ds-group-title">Lavender — Empathy &amp; Soft Surfaces</h3>
+            <div class="ds-swatch-grid">
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-lavender-400); color: var(--color-plum-950);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-lavender-400</span>
+                  <span class="ds-swatch__hex">#A480CF</span>
+                  <p class="ds-swatch__role">Decorative borders/accents on #2D1647</p>
+                  <span class="ds-swatch__contrast">4.99:1 on #2D1647</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-lavender-300); color: var(--color-plum-950);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-lavender-300</span>
+                  <span class="ds-swatch__hex">#C7B1E6</span>
+                  <p class="ds-swatch__role">Soft accent text/eyebrows on #2D1647</p>
+                  <span class="ds-swatch__contrast">8.24:1 on #2D1647 (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-lavender-200); color: var(--color-plum-900);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-lavender-200</span>
+                  <span class="ds-swatch__hex">#E3D6F5</span>
+                  <p class="ds-swatch__role">Soft badge/pill fills, dividers</p>
+                  <span class="ds-swatch__contrast">11.54:1 on #2D1647 (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-lavender-100); color: var(--color-plum-950);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-lavender-100</span>
+                  <span class="ds-swatch__hex">#F3ECFC</span>
+                  <p class="ds-swatch__role">Alternating calm section surface, tinted cards</p>
+                  <span class="ds-swatch__contrast">15.56:1 with #1E102F</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-lavender-50); color: var(--color-plum-950);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-lavender-50</span>
+                  <span class="ds-swatch__hex">#FAF7FE</span>
+                  <p class="ds-swatch__role">Whisper-lavender page canvas</p>
+                  <span class="ds-swatch__contrast">16.92:1 with #1E102F</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- White & Calm Neutrals -->
+          <div class="ds-palette-group">
+            <h3 class="ds-group-title">White &amp; Calm Neutrals</h3>
+            <div class="ds-swatch-grid">
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-white); color: var(--color-plum-950);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-white</span>
+                  <span class="ds-swatch__hex">#FFFFFF</span>
+                  <p class="ds-swatch__role">Elevated cards &amp; bright section surface</p>
+                  <span class="ds-swatch__contrast">17.94:1 with #1E102F</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-ink-secondary); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-ink-secondary</span>
+                  <span class="ds-swatch__hex">#4E425F</span>
+                  <p class="ds-swatch__role">Secondary body copy &amp; leads</p>
+                  <span class="ds-swatch__contrast">9.26:1 on #FFF (AAA)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-ink-subtle); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-ink-subtle</span>
+                  <span class="ds-swatch__hex">#685B7B</span>
+                  <p class="ds-swatch__role">Helper hints &amp; captions</p>
+                  <span class="ds-swatch__contrast">6.23:1 on #FFF (AA+)</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div
+                  class="ds-swatch__chip ds-swatch__chip--border-demo"
+                  style="background: var(--color-white); --swatch-ring: var(--color-border-subtle);"
+                ></div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-border-subtle</span>
+                  <span class="ds-swatch__hex">#DDD2EC</span>
+                  <p class="ds-swatch__role">Decorative card/section hairlines</p>
+                  <span class="ds-swatch__contrast">Decorative only</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div
+                  class="ds-swatch__chip ds-swatch__chip--border-demo"
+                  style="background: var(--color-white); --swatch-ring: var(--color-border-control);"
+                ></div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-border-control</span>
+                  <span class="ds-swatch__hex">#7D6D94</span>
+                  <p class="ds-swatch__role">Form input &amp; control boundaries</p>
+                  <span class="ds-swatch__contrast">4.68:1 on #FFF (1.4.11)</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Semantic Feedback & Focus -->
+          <div class="ds-palette-group">
+            <h3 class="ds-group-title">Semantic Feedback &amp; Focus Rings</h3>
+            <div class="ds-swatch-grid">
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-error); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-error</span>
+                  <span class="ds-swatch__hex">#B42348</span>
+                  <p class="ds-swatch__role">Validation errors (paired with icon)</p>
+                  <span class="ds-swatch__contrast">6.41:1 on #FFF · 5.86:1 on blush</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-error-bg); color: var(--color-error);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-error-bg</span>
+                  <span class="ds-swatch__hex">#FDF2F5</span>
+                  <p class="ds-swatch__role">Soft blush error notice surface</p>
+                  <span class="ds-swatch__contrast">5.86:1 with --color-error</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-success); color: var(--color-white);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-success</span>
+                  <span class="ds-swatch__hex">#1E6B4B</span>
+                  <p class="ds-swatch__role">Confirmation text, icon &amp; border</p>
+                  <span class="ds-swatch__contrast">6.44:1 on #FFF · 5.99:1 on mint</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div class="ds-swatch__chip" style="background: var(--color-success-bg); color: var(--color-success);">Aa</div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-success-bg</span>
+                  <span class="ds-swatch__hex">#EFF9F4</span>
+                  <p class="ds-swatch__role">Soft mint confirmation surface</p>
+                  <span class="ds-swatch__contrast">5.99:1 with --color-success</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div
+                  class="ds-swatch__chip ds-swatch__chip--border-demo"
+                  style="background: var(--color-lavender-50); --swatch-ring: var(--color-focus-ring);"
+                ></div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-focus-ring</span>
+                  <span class="ds-swatch__hex">#5B2C8E</span>
+                  <p class="ds-swatch__role">3px focus ring on light surfaces</p>
+                  <span class="ds-swatch__contrast">9.02:1 on #FAF7FE</span>
+                </div>
+              </article>
+              <article class="ds-swatch">
+                <div
+                  class="ds-swatch__chip ds-swatch__chip--border-demo"
+                  style="background: var(--color-plum-900); --swatch-ring: var(--color-focus-ring-dark);"
+                ></div>
+                <div class="ds-swatch__meta">
+                  <span class="ds-swatch__token">--color-focus-ring-dark</span>
+                  <span class="ds-swatch__hex">#E3D6F5</span>
+                  <p class="ds-swatch__role">3px focus ring on dark surfaces</p>
+                  <span class="ds-swatch__contrast">11.54:1 on #2D1647</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography Specimen -->
+      <section id="typography" class="section section--tinted" aria-labelledby="type-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Typography</span>
+            <h2 id="type-heading" class="section-title">Fraunces &amp; Plus Jakarta Sans</h2>
+            <p class="section-lead">
+              Fluid <code>clamp()</code> display sizes keep max/min ratios well under 2.5× so
+              200% zoom always succeeds. Unitless line heights preserve comfortable rhythm.
+            </p>
+          </div>
+
+          <div class="ds-type-list">
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Display</strong>
+                <code>--text-display</code>
+                <span>Fraunces · Leading 1.08</span>
+              </div>
+              <p class="ds-sample-display">Giving Lupus a Voice.</p>
+            </div>
+
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Heading 2</strong>
+                <code>--text-h2</code>
+                <span>Fraunces · Leading 1.16</span>
+              </div>
+              <p class="ds-sample-h2">Understanding begins when we listen.</p>
+            </div>
+
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Heading 3</strong>
+                <code>--text-h3</code>
+                <span>Fraunces · Leading 1.3</span>
+              </div>
+              <p class="ds-sample-h3">Living gently through flare days and quiet wins</p>
+            </div>
+
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Lead</strong>
+                <code>--text-lead</code>
+                <span>Plus Jakarta Sans · Leading 1.68</span>
+              </div>
+              <p class="ds-sample-lead">
+                Lupus affects everyone differently. Naming symptoms honestly helps families,
+                friends, and communities offer steadier care without judgment.
+              </p>
+            </div>
+
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Body</strong>
+                <code>--text-body (1.0625rem)</code>
+                <span>Plus Jakarta Sans · Leading 1.7</span>
+              </div>
+              <p class="ds-sample-body">
+                Diagnosed in 2024, Enekole created The Lupus Voice so no one has to translate an
+                invisible chronic illness alone. Open spacing and soft lavender surfaces reduce
+                reading strain for tired eyes.
+              </p>
+            </div>
+
+            <div class="ds-type-row">
+              <div class="ds-type-meta">
+                <strong>Subtle / Helper</strong>
+                <code>--text-sm / --text-xs</code>
+                <span>Plus Jakarta Sans · #685B7B</span>
+              </div>
+              <p class="ds-sample-subtle">
+                World Lupus Day is observed every May 10. All submissions are optional and reviewed
+                with care before anything is ever shared publicly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Components: Buttons, Eyebrows & Cards -->
+      <section id="components" class="section section--white" aria-labelledby="components-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Core Components</span>
+            <h2 id="components-heading" class="section-title">Buttons, Eyebrows &amp; Surfaces</h2>
+            <p class="section-lead">
+              All buttons enforce a 48px minimum height (52px on coarse touch pointers) and use
+              calm plum elevation with clear hover and focus-visible states.
+            </p>
+          </div>
+
+          <div class="ds-showcase-grid">
+            <div class="card ds-stack">
+              <h3>Light Surface Controls</h3>
+              <div class="ds-row">
+                <span class="eyebrow">Eyebrow Pill</span>
+                <span class="eyebrow eyebrow--dot">May · Awareness Month</span>
+              </div>
+              <div class="ds-row">
+                <button type="button" class="btn btn--primary">Primary Action</button>
+                <button type="button" class="btn btn--secondary">Secondary</button>
+                <button type="button" class="btn btn--ghost">Ghost Link</button>
+              </div>
+              <div class="ds-row">
+                <button type="button" class="btn btn--primary btn--lg">Share Your Story</button>
+                <button type="button" class="btn btn--secondary" disabled>Disabled</button>
+              </div>
+            </div>
+
+            <div class="ds-dark-panel" data-surface="dark">
+              <span class="eyebrow eyebrow--dot">Dark Surface Context</span>
+              <h3>Deep Plum Vision Band</h3>
+              <p>
+                Inside <code>data-surface="dark"</code>, eyebrows invert subtly, ghost buttons
+                brighten to soft lavender, and keyboard focus rings automatically switch to
+                <code>--color-focus-ring-dark</code> (#E3D6F5).
+              </p>
+              <div class="ds-row">
+                <button type="button" class="btn btn--white">Read the Vision</button>
+                <button type="button" class="btn btn--ghost">Learn More</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-card-grid" style="margin-block-start: var(--space-10);">
+            <article class="card ds-card-sample">
+              <span class="ds-card-tag">.card</span>
+              <h3>White Editorial Card</h3>
+              <p>
+                Elevated gently above the whisper-lavender canvas using a hairline lavender border
+                and subtle plum-tinted shadow.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-card-sample">
+              <span class="ds-card-tag">.card.card--tinted</span>
+              <h3>Tinted Lavender Card</h3>
+              <p>
+                A quiet flat surface (<code>#F3ECFC</code>) ideal for gentle takeaways, symptom
+                notes, and secondary callouts inside white sections.
+              </p>
+            </article>
+
+            <article class="card card--dark ds-card-sample" data-surface="dark">
+              <span class="ds-card-tag">.card.card--dark</span>
+              <h3>Deep Plum Vision Card</h3>
+              <p>
+                High-dignity anchor surface (<code>#2D1647</code>) reserved for the founder vision
+                statement, key awareness moments, and the site footer.
+              </p>
+            </article>
+          </div>
+
+          <!-- Spacing / Radii / Elevation quick visual strip -->
+          <div class="ds-scale-grid" style="margin-block-start: var(--space-12);">
+            <div class="card card--tinted ds-stack">
+              <h3>Spacing Scale</h3>
+              <div class="ds-spacing-list">
+                <div class="ds-spacing-row"><code>--space-2</code><div class="ds-spacing-bar" style="inline-size: var(--space-2);"></div></div>
+                <div class="ds-spacing-row"><code>--space-4</code><div class="ds-spacing-bar" style="inline-size: var(--space-4);"></div></div>
+                <div class="ds-spacing-row"><code>--space-6</code><div class="ds-spacing-bar" style="inline-size: var(--space-6);"></div></div>
+                <div class="ds-spacing-row"><code>--space-8</code><div class="ds-spacing-bar" style="inline-size: var(--space-8);"></div></div>
+                <div class="ds-spacing-row"><code>--space-12</code><div class="ds-spacing-bar" style="inline-size: var(--space-12);"></div></div>
+                <div class="ds-spacing-row"><code>--space-20</code><div class="ds-spacing-bar" style="inline-size: min(100%, var(--space-20));"></div></div>
+              </div>
+            </div>
+
+            <div class="card card--tinted ds-stack">
+              <h3>Corner Radii</h3>
+              <div class="ds-radii-row">
+                <div class="ds-radius-chip" style="border-radius: var(--radius-sm);">sm</div>
+                <div class="ds-radius-chip" style="border-radius: var(--radius-md);">md</div>
+                <div class="ds-radius-chip" style="border-radius: var(--radius-lg);">lg</div>
+                <div class="ds-radius-chip" style="border-radius: var(--radius-xl);">xl</div>
+                <div class="ds-radius-chip" style="border-radius: var(--radius-pill); inline-size: 6.25rem;">pill</div>
+              </div>
+            </div>
+
+            <div class="card card--tinted ds-stack">
+              <h3>Tinted Plum Elevation</h3>
+              <div class="ds-shadow-stack">
+                <div class="ds-shadow-box" style="box-shadow: var(--shadow-xs);"><strong>--shadow-xs</strong> · Swatches &amp; micro lifts</div>
+                <div class="ds-shadow-box" style="box-shadow: var(--shadow-sm);"><strong>--shadow-sm</strong> · Default cards &amp; buttons</div>
+                <div class="ds-shadow-box" style="box-shadow: var(--shadow-md);"><strong>--shadow-md</strong> · Hover cards &amp; popovers</div>
+                <div class="ds-shadow-box" style="box-shadow: var(--shadow-lg);"><strong>--shadow-lg</strong> · Dialogs &amp; hero frames</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessible Forms Preview -->
+      <section id="forms" class="section section--tinted" aria-labelledby="forms-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Accessible Forms</span>
+            <h2 id="forms-heading" class="section-title">Form Controls &amp; Validation States</h2>
+            <p class="section-lead">
+              Labels connect explicitly via <code>for</code>/<code>id</code>, helper hints sit
+              above controls, borders exceed 3:1 contrast, and validation never relies on color
+              alone.
+            </p>
+          </div>
+
+          <div class="ds-form-grid">
+            <form class="card ds-form" action="#" method="get" aria-labelledby="demo-form-title">
+              <h3 id="demo-form-title">Interactive Control Preview</h3>
+
+              <div class="ds-field">
+                <label class="ds-label" for="ds-name">Your name or nickname</label>
+                <span class="ds-hint" id="ds-name-hint">You may share anonymously if you prefer.</span>
+                <input
+                  class="ds-input"
+                  id="ds-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  aria-describedby="ds-name-hint"
+                  placeholder="e.g., Ada"
+                />
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="ds-story">Your reflection</label>
+                <span class="ds-hint" id="ds-story-hint">Write as much or as little as feels comfortable today.</span>
+                <textarea
+                  class="ds-textarea"
+                  id="ds-story"
+                  name="story"
+                  aria-describedby="ds-story-hint"
+                  placeholder="One thing I wish people understood about lupus..."
+                ></textarea>
+              </div>
+
+              <label class="ds-checkbox-label" for="ds-consent">
+                <input class="ds-checkbox" id="ds-consent" type="checkbox" checked />
+                <span>I understand The Lupus Voice may reach out warmly before sharing anything publicly.</span>
+              </label>
+
+              <p class="ds-hint">Static visual specimen — no data is sent from this page.</p>
+            </form>
+
+            <div class="card ds-stack">
+              <h3>Non-Color Validation Examples</h3>
+
+              <div class="ds-field">
+                <label class="ds-label" for="ds-email-err">Email address <span aria-hidden="true">*</span></label>
+                <input
+                  class="ds-input ds-input--invalid"
+                  id="ds-email-err"
+                  type="email"
+                  value="enekole@example"
+                  aria-invalid="true"
+                  aria-describedby="ds-email-error-msg"
+                />
+                <p class="ds-inline-error" id="ds-email-error-msg">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M12 3.5L21 19.5H3L12 3.5Z"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linejoin="round"
+                    />
+                    <path d="M12 9.5v4.5M12 16.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                  <span>Please include a complete domain, like name@example.com.</span>
+                </p>
+              </div>
+
+              <div class="ds-alert ds-alert--error" role="note">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9" />
+                  <path d="M12 8v5M12 16v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <span><strong>Check one field:</strong> Error alerts combine border, blush tint, icon, and plain guidance.</span>
+              </div>
+
+              <div class="ds-alert ds-alert--success" role="note">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9" />
+                  <path
+                    d="M8.5 12.2l2.4 2.4 4.8-4.8"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span><strong>Thank you for sharing.</strong> Success states pair calm green contrast with a checkmark icon and warm copy.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessibility & Motion Notes -->
+      <section id="accessibility" class="section section--white" aria-labelledby="a11y-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Standards &amp; Care</span>
+            <h2 id="a11y-heading" class="section-title">Accessibility &amp; Motion Principles</h2>
+            <p class="section-lead">
+              Built on modern web standards with special empathy for readers experiencing brain
+              fog, fatigue, or light sensitivity.
+            </p>
+          </div>
+
+          <div class="ds-notes-grid">
+            <article class="card card--tinted ds-note">
+              <h3>Reduced Motion Opt-In</h3>
+              <p>
+                <code>scroll-behavior: smooth</code>, button lifts, and <code>.reveal</code>
+                scroll-entry effects only run inside <code>prefers-reduced-motion: no-preference</code>.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-note">
+              <h3>Always-Visible Content</h3>
+              <p>
+                <code>.reveal</code> defaults to <code>opacity: 1</code> and only animates inside
+                <code>@supports ((animation-timeline: view()) and (animation-range: entry))</code>.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-note">
+              <h3>Contrast &amp; Forced Colors</h3>
+              <p>
+                Full <code>prefers-contrast: more</code> and <code>forced-colors: active</code>
+                fallbacks keep borders, buttons, eyebrows, and focus rings legible everywhere.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-note">
+              <h3>Focus &amp; Skip Navigation</h3>
+              <p>
+                Global 3px <code>:focus-visible</code> outlines flip automatically on
+                <code>data-surface="dark"</code>, paired with a crisp top-left skip link.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-note">
+              <h3>Safe Color Mixing</h3>
+              <p>
+                Avoid <code>color-mix(in oklch, ...)</code> with neutrals (Chromium bug 565837690).
+                Prefer predefined tokens or <code>color-mix(in oklab, ...)</code>.
+              </p>
+            </article>
+
+            <article class="card card--tinted ds-note">
+              <h3>Cascade Layers</h3>
+              <p>
+                Predictable priority order:
+                <code>reset, tokens, base, layout, components, sections, motion</code>. Zero
+                specificity wars.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ds-footer" data-surface="dark">
+      <div class="container ds-footer__inner">
+        <div>
+          <p>
+            <strong>The Lupus Voice</strong> · Design System Reference — Honoring Enekole’s story
+            (diagnosed 2024) and World Lupus Day (May 10).
+          </p>
+        </div>
+        <a href="./index.html" class="btn btn--white">Back to Landing Page</a>
+      </div>
+    </footer>
+  </body>
+</html>
